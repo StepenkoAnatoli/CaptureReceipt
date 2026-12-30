@@ -1,0 +1,392 @@
+{
+  "H01-A": [],
+  "H01-B": [
+    {
+      "draft": "draft1.json",
+      "at": 1798643392.376999,
+      "rows": [
+        {
+          "item": 1,
+          "capture": "s01.txt",
+          "url": "https://pandas.pydata.org/pandas-docs/version/2.2/whatsnew/v2.2.0.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "8703397089a7132b0af8747fe598df9edfd01af69386a265b100b3b44bf2d5fd",
+          "quoteWords": 5
+        },
+        {
+          "item": 2,
+          "capture": "s02.txt",
+          "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "2565e0982fc7c5a3726131ffe1f2272bee87ec1a8546890587f3a88fdf91661a",
+          "quoteWords": 10
+        },
+        {
+          "item": 3,
+          "capture": "s02.txt",
+          "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "e684e1548c190a18214f61011dff71864258c6429ea49c2642ce3a16172d3008",
+          "quoteWords": 11
+        }
+      ]
+    }
+  ],
+  "H02-A": [],
+  "H02-B": [
+    {
+      "draft": "draft1.json",
+      "at": 1798643396.2551243,
+      "rows": [
+        {
+          "item": 1,
+          "capture": "s01.txt",
+          "url": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "8007f8242872ff3530bee2cb1c9d4eff59db27a9b39b5329fba32b45224b1b05",
+          "quoteWords": 8
+        },
+        {
+          "item": 2,
+          "capture": "s02.txt",
+          "url": "https://doc.rust-lang.org/cargo/reference/manifest.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "738d6ec4499d5e40e825de02c1676b1f7190c20ccaf15088e3114019fcda7ae5",
+          "quoteWords": 7
+        },
+        {
+          "item": 3,
+          "capture": "s03.txt",
+          "url": "https://doc.rust-lang.org/stable/cargo/commands/cargo-fix.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "7ff493a7b5895cd250045ff919be0a670d5cb88cf9535c0834b18655a0c0593a",
+          "quoteWords": 10
+        }
+      ]
+    }
+  ],
+  "H03-A": [],
+  "H03-B": [
+    {
+      "draft": "draft1.json",
+      "at": 1798643437.4371443,
+      "rows": [
+        {
+          "item": 1,
+          "capture": "s01.txt",
+          "url": "https://spec.openapis.org/oas/v3.0.3.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "5a27e07099c4a0649e760050c99287e8373a10ba5825ed21b55c8b26758cc548",
+          "quoteWords": 9
+        },
+        {
+          "item": 2,
+          "capture": "s03.txt",
+          "url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "414f4d6e84a05f11f4c4f3e9ff4a1e53e2a8c1f1e030c12ac5a5907047a00384",
+          "quoteWords": 11
+        },
+        {
+          "item": 3,
+          "capture": "s02.txt",
+          "url": "https://spec.openapis.org/oas/v3.1.0.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "4b7ec6c5c7133523d30025273b40610c8d9d18fd2e3fa00a2641c9a96ad49dd4",
+          "quoteWords": 9
+        }
+      ]
+    }
+  ],
+  "H04-A": [],
+  "H04-B": [
+    {
+      "draft": "draft1.json",
+      "at": 1798643440.1889753,
+      "rows": [
+        {
+          "item": 1,
+          "capture": "s01.txt",
+          "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "329c989e4d5392084e6f46d4b473588fd62276333e03c00c8d5ed282553d322c",
+          "quoteWords": 9
+        },
+        {
+          "item": 2,
+          "capture": "s01.txt",
+          "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "a80b3424ae075231df3889e398b83c45682c607db11daab82a511af15504b999",
+          "quoteWords": 6
+        },
+        {
+          "item": 3,
+          "capture": "s01.txt",
+          "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "65ea1008c60ba2ae0c0907cfd0b11db6f040b2d60696611dcc5611170ec4c1fb",
+          "quoteWords": 6
+        }
+      ]
+    }
+  ],
+  "H05-A": [],
+  "H05-B": [
+    {
+      "draft": "draft1.json",
+      "at": 1798643465.7797222,
+      "rows": [
+        {
+          "item": 1,
+          "capture": "s04.txt",
+          "url": "https://cmake.org/cmake/help/v3.27/module/FindPythonInterp.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "a9d6e91f4b2d7da42ab3077e3ae36357ce4de7d2fa8daedf1c40f5b63ac92e32",
+          "quoteWords": 10
+        },
+        {
+          "item": 2,
+          "capture": "s01.txt",
+          "url": "https://cmake.org/cmake/help/v3.27/policy/CMP0148.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "f267c2dc46ecedc87015773a3391f463a1779ec5e7166dd8e8988906994a3660",
+          "quoteWords": 11
+        },
+        {
+          "item": 3,
+          "capture": "s02.txt",
+          "url": "https://cmake.org/cmake/help/v3.26/module/FindPythonInterp.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "78bd19957af06ab4b0271e3662325615d580197ad758146d764a162ad8be8a08",
+          "quoteWords": 7
+        }
+      ]
+    }
+  ],
+  "H06-A": [],
+  "H06-B": [
+    {
+      "draft": "draft1.json",
+      "at": 1798643509.4385471,
+      "rows": [
+        {
+          "item": 1,
+          "capture": "s01.txt",
+          "url": "https://raw.githubusercontent.com/git/git/v2.28.0/Documentation/RelNotes/2.28.0.txt",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "24a13558e9d238751c95ef9970c405933aa89e996d2956eb8c61af8a2b945d3e",
+          "quoteWords": 10
+        },
+        {
+          "item": 2,
+          "capture": "s02.txt",
+          "url": "https://git-scm.com/docs/git-init",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "285577966f5fd53110152b1cbb7d1ac3d712e57e15f7ca7ec9e346d05900e001",
+          "quoteWords": 12
+        },
+        {
+          "item": 3,
+          "capture": "s02.txt",
+          "url": "https://git-scm.com/docs/git-init",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "249dda1351e558fbd40b33ef3ee87b80d7f18029dcb07e543d330f578a3ac25e",
+          "quoteWords": 9
+        }
+      ]
+    }
+  ],
+  "H07-A": [],
+  "H07-B": [
+    {
+      "draft": "draft1.json",
+      "at": 1798643509.7519963,
+      "rows": [
+        {
+          "item": 1,
+          "capture": "s01.txt",
+          "url": "https://docs.docker.com/compose/how-tos/startup-order/",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "e09ba76973fd0f6a0f1eaf29f38700dfc91688d3a996a2b1a7581dd7e978ec99",
+          "quoteWords": 12
+        },
+        {
+          "item": 2,
+          "capture": "s01.txt",
+          "url": "https://docs.docker.com/compose/how-tos/startup-order/",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "3d23986c6332e29783c0ce51ca29531e19106fc2c8d66a214176a75ff837916d",
+          "quoteWords": 11
+        },
+        {
+          "item": 3,
+          "capture": "s02.txt",
+          "url": "https://compose-spec.github.io/compose-spec/workload_spec.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "9abd47d565a69235a4561e95718617d44eff08960cac5a9c12beded1683bf86b",
+          "quoteWords": 11
+        }
+      ]
+    }
+  ],
+  "H08-A": [],
+  "H08-B": [
+    {
+      "draft": "draft1.json",
+      "at": 1798643514.0539432,
+      "rows": [
+        {
+          "item": 1,
+          "capture": "s01.txt",
+          "url": "https://nodejs.org/download/release/v20.11.0/docs/api/esm.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "ab21fc236b080de7afcbb4c72540ba98b6c3b8c36e572c2fd0c2e403eed2886f",
+          "quoteWords": 3
+        },
+        {
+          "item": 2,
+          "capture": "s02.txt",
+          "url": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "dad21eacb2863060a5b34b38b27ac31b34c2ba614c8a118ac95fd12c4e17816a",
+          "quoteWords": 7
+        },
+        {
+          "item": 3,
+          "capture": "s02.txt",
+          "url": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "df7ca98f4d2877de10cea5d20792bd46ac5a722aae29c85fd74ab643fd3bf7f7",
+          "quoteWords": 12
+        }
+      ]
+    }
+  ],
+  "H09-A": [],
+  "H09-B": [
+    {
+      "draft": "draft1.json",
+      "at": 1798643566.2916121,
+      "rows": [
+        {
+          "item": 1,
+          "capture": "s01.txt",
+          "url": "https://docs.python.org/3.12/library/logging.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "9dbb5e80efecfcda295c8e4d08dd61a8a5275c6a1e60a5e74db4f6f3dde7b7bd",
+          "quoteWords": 11
+        },
+        {
+          "item": 2,
+          "capture": "s02.txt",
+          "url": "https://docs.python.org/3.11/library/logging.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "b75e96e39f52a43cbfd24a29d7c470d5f88b12759c9edd04ff5b17c294e1cd7e",
+          "quoteWords": 7
+        },
+        {
+          "item": 3,
+          "capture": "s01.txt",
+          "url": "https://docs.python.org/3.12/library/logging.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "9c0edf690ffbd5674a2f97c86bc61f8ca206f6c16c8335d723136577ea624b4d",
+          "quoteWords": 7
+        }
+      ]
+    }
+  ],
+  "H10-A": [],
+  "H10-B": [
+    {
+      "draft": "draft1.json",
+      "at": 1798643581.4277472,
+      "rows": [
+        {
+          "item": 1,
+          "capture": "s01.txt",
+          "url": "https://www.postgresql.org/docs/14/ddl-constraints.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "2764cf755b0379210a1f3adb8b84e46431482631c67608a094f4053c26b2be8d",
+          "quoteWords": 10
+        },
+        {
+          "item": 2,
+          "capture": "s02.txt",
+          "url": "https://www.postgresql.org/docs/15/release-15.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "45b9d6cc7a6f8a12465e47ccf0f58dc9acf49cb4f56ac1f672950a0b83633347",
+          "quoteWords": 12
+        },
+        {
+          "item": 3,
+          "capture": "s03.txt",
+          "url": "https://www.postgresql.org/docs/15/ddl-constraints.html",
+          "exit": 0,
+          "stdout": "PASS: capture identity verified\n",
+          "stderr": "",
+          "quoteSha256": "b561c089426a522f39eaf310084e13003d25331adc518caba5a866a90dbc0569",
+          "quoteWords": 6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Observed freeze at 2026-12-30T15:08:55Z, before first worker launch. Hashes recorded in tool output; no external timestamp service or pre-run remote commit.
+ab7c4ba33a6d136a7c0ae08a8821f1a29cf2daf868127cae69d1d9bee937aef3  pack/PREREGISTRATION.md
+9578040eb7069cac1171d369c9a4ae611e5e1a3eab3563df07abd70e4cfe0416  pack/TASKS.json
+98a588746aa11c1194a7e95fe36c8f9117227b5606ee04c61572f2e61e41b591  pack/check_draft.py
+448ee16fba5564663d7147aa0437d06dca50b39e85849b3c2c7111d44889c87e  pack/fetch_capture.py

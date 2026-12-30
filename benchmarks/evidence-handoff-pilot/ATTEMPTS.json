@@ -1,0 +1,322 @@
+{
+  "H01-A": [
+    {
+      "attempt": 1,
+      "url": "https://pandas.pydata.org/pandas-docs/version/2.2/whatsnew/v2.2.0.html",
+      "at": 1798643360.6505792
+    },
+    {
+      "attempt": 2,
+      "url": "https://pandas.pydata.org/pandas-docs/version/3.0/whatsnew/v3.0.0.html",
+      "at": 1798643363.3604124
+    },
+    {
+      "attempt": 3,
+      "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+      "at": 1798643365.81754
+    }
+  ],
+  "H01-B": [
+    {
+      "attempt": 1,
+      "url": "https://pandas.pydata.org/pandas-docs/version/2.2/whatsnew/v2.2.0.html",
+      "at": 1798643363.7354438
+    },
+    {
+      "attempt": 2,
+      "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+      "at": 1798643366.2683153
+    },
+    {
+      "attempt": 3,
+      "url": "https://pandas.pydata.org/pandas-docs/version/3.0/whatsnew/v3.0.0.html",
+      "at": 1798643368.9003797
+    }
+  ],
+  "H02-A": [
+    {
+      "attempt": 1,
+      "url": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0.html",
+      "at": 1798643372.9292195
+    },
+    {
+      "attempt": 2,
+      "url": "https://doc.rust-lang.org/cargo/reference/manifest.html",
+      "at": 1798643375.9702568
+    },
+    {
+      "attempt": 3,
+      "url": "https://doc.rust-lang.org/stable/cargo/commands/cargo-fix.html",
+      "at": 1798643379.36012
+    },
+    {
+      "attempt": 4,
+      "url": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/",
+      "at": 1798643386.1133544
+    },
+    {
+      "attempt": 5,
+      "url": "https://doc.rust-lang.org/edition-guide/rust-2024/index.html",
+      "at": 1798643387.6942449
+    }
+  ],
+  "H02-B": [
+    {
+      "attempt": 1,
+      "url": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/",
+      "at": 1798643371.3735073
+    },
+    {
+      "attempt": 2,
+      "url": "https://doc.rust-lang.org/cargo/reference/manifest.html",
+      "at": 1798643374.5282972
+    },
+    {
+      "attempt": 3,
+      "url": "https://doc.rust-lang.org/stable/cargo/commands/cargo-fix.html",
+      "at": 1798643379.0466802
+    }
+  ],
+  "H03-A": [
+    {
+      "attempt": 1,
+      "url": "https://spec.openapis.org/oas/v3.0.3.html",
+      "at": 1798643374.849299
+    },
+    {
+      "attempt": 2,
+      "url": "https://spec.openapis.org/oas/v3.1.0.html",
+      "at": 1798643377.3836088
+    },
+    {
+      "attempt": 3,
+      "url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+      "at": 1798643388.6743143
+    }
+  ],
+  "H03-B": [
+    {
+      "attempt": 1,
+      "url": "https://spec.openapis.org/oas/v3.0.3.html",
+      "at": 1798643411.2004578
+    },
+    {
+      "attempt": 2,
+      "url": "https://spec.openapis.org/oas/v3.1.0.html",
+      "at": 1798643414.0277438
+    },
+    {
+      "attempt": 3,
+      "url": "https://json-schema.org/draft/2020-12/json-schema-validation.html",
+      "at": 1798643415.7747633
+    }
+  ],
+  "H04-A": [
+    {
+      "attempt": 1,
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "at": 1798643427.3506136
+    }
+  ],
+  "H04-B": [
+    {
+      "attempt": 1,
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "at": 1798643420.8393831
+    }
+  ],
+  "H05-A": [
+    {
+      "attempt": 1,
+      "url": "https://cmake.org/cmake/help/v3.27/policy/CMP0148.html",
+      "at": 1798643430.0569353
+    },
+    {
+      "attempt": 2,
+      "url": "https://cmake.org/cmake/help/v3.26/module/FindPythonInterp.html",
+      "at": 1798643435.0652854
+    },
+    {
+      "attempt": 3,
+      "url": "https://cmake.org/cmake/help/v3.27/module/FindPython3.html",
+      "at": 1798643439.5741224
+    },
+    {
+      "attempt": 4,
+      "url": "https://cmake.org/cmake/help/v3.27/module/FindPython.html",
+      "at": 1798643441.8987944
+    },
+    {
+      "attempt": 5,
+      "url": "https://cmake.org/cmake/help/v3.27/module/FindPython2.html",
+      "at": 1798643444.402773
+    }
+  ],
+  "H05-B": [
+    {
+      "attempt": 1,
+      "url": "https://cmake.org/cmake/help/v3.27/policy/CMP0148.html",
+      "at": 1798643436.3503604
+    },
+    {
+      "attempt": 2,
+      "url": "https://cmake.org/cmake/help/v3.26/module/FindPythonInterp.html",
+      "at": 1798643439.7557313
+    },
+    {
+      "attempt": 3,
+      "url": "https://cmake.org/cmake/help/v3.27/module/FindPython3.html",
+      "at": 1798643441.637399
+    },
+    {
+      "attempt": 4,
+      "url": "https://cmake.org/cmake/help/v3.27/module/FindPythonInterp.html",
+      "at": 1798643450.5493214
+    }
+  ],
+  "H06-A": [
+    {
+      "attempt": 1,
+      "url": "https://git-scm.com/docs/git-init/2.28.0",
+      "at": 1798643481.4537408
+    },
+    {
+      "attempt": 2,
+      "url": "https://github.com/git/git/blob/master/Documentation/RelNotes/2.28.0.adoc",
+      "at": 1798643483.7580855
+    },
+    {
+      "attempt": 3,
+      "url": "https://git-scm.com/docs/git-config/2.28.0",
+      "at": 1798643492.7092366
+    },
+    {
+      "attempt": 4,
+      "url": "https://git-scm.com/docs/git-init/2.43.0",
+      "at": 1798643495.4113405
+    }
+  ],
+  "H06-B": [
+    {
+      "attempt": 1,
+      "url": "https://raw.githubusercontent.com/git/git/v2.28.0/Documentation/RelNotes/2.28.0.txt",
+      "at": 1798643478.1841981
+    },
+    {
+      "attempt": 2,
+      "url": "https://git-scm.com/docs/git-init",
+      "at": 1798643480.054388
+    },
+    {
+      "attempt": 3,
+      "url": "https://git-scm.com/docs/git-init/2.28.0",
+      "at": 1798643489.2298555
+    }
+  ],
+  "H07-A": [
+    {
+      "attempt": 1,
+      "url": "https://docs.docker.com/compose/how-tos/startup-order",
+      "at": 1798643489.8020716
+    },
+    {
+      "attempt": 2,
+      "url": "https://compose-spec.github.io/compose-spec/workload_spec.html",
+      "at": 1798643492.705569
+    }
+  ],
+  "H07-B": [
+    {
+      "attempt": 1,
+      "url": "https://docs.docker.com/compose/how-tos/startup-order/",
+      "at": 1798643493.8459778
+    },
+    {
+      "attempt": 2,
+      "url": "https://compose-spec.github.io/compose-spec/workload_spec.html",
+      "at": 1798643496.9175096
+    }
+  ],
+  "H08-A": [
+    {
+      "attempt": 1,
+      "url": "https://nodejs.org/download/release/v20.11.0/docs/api/esm.html",
+      "at": 1798643534.5330617
+    },
+    {
+      "attempt": 2,
+      "url": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+      "at": 1798643536.1331043
+    }
+  ],
+  "H08-B": [
+    {
+      "attempt": 1,
+      "url": "https://nodejs.org/download/release/v20.11.0/docs/api/esm.html",
+      "at": 1798643500.501821
+    },
+    {
+      "attempt": 2,
+      "url": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+      "at": 1798643502.7838137
+    }
+  ],
+  "H09-A": [
+    {
+      "attempt": 1,
+      "url": "https://docs.python.org/3.12/library/logging.html",
+      "at": 1798643541.1343632
+    },
+    {
+      "attempt": 2,
+      "url": "https://docs.python.org/3.11/library/logging.html",
+      "at": 1798643543.1800802
+    }
+  ],
+  "H09-B": [
+    {
+      "attempt": 1,
+      "url": "https://docs.python.org/3.12/library/logging.html",
+      "at": 1798643550.3166995
+    },
+    {
+      "attempt": 2,
+      "url": "https://docs.python.org/3.11/library/logging.html",
+      "at": 1798643552.0381823
+    }
+  ],
+  "H10-A": [
+    {
+      "attempt": 1,
+      "url": "https://www.postgresql.org/docs/14/sql-createtable.html",
+      "at": 1798643561.471924
+    },
+    {
+      "attempt": 2,
+      "url": "https://www.postgresql.org/docs/15/release-15.html",
+      "at": 1798643563.393875
+    },
+    {
+      "attempt": 3,
+      "url": "https://www.postgresql.org/docs/15/sql-createtable.html",
+      "at": 1798643566.553981
+    }
+  ],
+  "H10-B": [
+    {
+      "attempt": 1,
+      "url": "https://www.postgresql.org/docs/14/ddl-constraints.html",
+      "at": 1798643559.8199892
+    },
+    {
+      "attempt": 2,
+      "url": "https://www.postgresql.org/docs/15/release-15.html",
+      "at": 1798643562.6537902
+    },
+    {
+      "attempt": 3,
+      "url": "https://www.postgresql.org/docs/15/ddl-constraints.html",
+      "at": 1798643565.7498043
+    }
+  ]
+}

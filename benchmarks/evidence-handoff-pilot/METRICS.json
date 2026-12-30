@@ -1,0 +1,1370 @@
+[
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      },
+      {
+        "file": "s03.body",
+        "matches": true
+      },
+      {
+        "file": "s03.txt",
+        "matches": true
+      }
+    ],
+    "task": "H01",
+    "arm": "A",
+    "label": "P07",
+    "elapsed": 35.98858284950256,
+    "start": 1798643349.5980198,
+    "end": 1798643385.5866027,
+    "expired": false,
+    "complete": true,
+    "captures": 3,
+    "attempts": 3,
+    "gate_pass": null,
+    "gate_attempts": 0,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 5
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 10
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 7
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      },
+      {
+        "file": "s03.body",
+        "matches": true
+      },
+      {
+        "file": "s03.txt",
+        "matches": true
+      }
+    ],
+    "task": "H01",
+    "arm": "B",
+    "label": "P19",
+    "elapsed": 40.54725790023804,
+    "start": 1798643354.8262706,
+    "end": 1798643395.3735285,
+    "expired": false,
+    "complete": true,
+    "captures": 3,
+    "attempts": 3,
+    "gate_pass": true,
+    "gate_attempts": 1,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 5
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 10
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      },
+      {
+        "file": "s03.body",
+        "matches": true
+      },
+      {
+        "file": "s03.txt",
+        "matches": true
+      },
+      {
+        "file": "s04.body",
+        "matches": true
+      },
+      {
+        "file": "s04.txt",
+        "matches": true
+      },
+      {
+        "file": "s05.body",
+        "matches": true
+      },
+      {
+        "file": "s05.txt",
+        "matches": true
+      }
+    ],
+    "task": "H02",
+    "arm": "A",
+    "label": "P18",
+    "elapsed": 34.301037549972534,
+    "start": 1798643366.384359,
+    "end": 1798643400.6853964,
+    "expired": false,
+    "complete": true,
+    "captures": 5,
+    "attempts": 5,
+    "gate_pass": null,
+    "gate_attempts": 0,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 8
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 12
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 10
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      },
+      {
+        "file": "s03.body",
+        "matches": true
+      },
+      {
+        "file": "s03.txt",
+        "matches": true
+      }
+    ],
+    "task": "H02",
+    "arm": "B",
+    "label": "P08",
+    "elapsed": 39.19596982002258,
+    "start": 1798643359.9383492,
+    "end": 1798643399.134319,
+    "expired": false,
+    "complete": true,
+    "captures": 3,
+    "attempts": 3,
+    "gate_pass": true,
+    "gate_attempts": 1,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 8
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 7
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 10
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      },
+      {
+        "file": "s03.body",
+        "matches": true
+      },
+      {
+        "file": "s03.txt",
+        "matches": true
+      }
+    ],
+    "task": "H03",
+    "arm": "A",
+    "label": "P06",
+    "elapsed": 37.21553897857666,
+    "start": 1798643369.3785849,
+    "end": 1798643406.5941238,
+    "expired": false,
+    "complete": true,
+    "captures": 3,
+    "attempts": 3,
+    "gate_pass": null,
+    "gate_attempts": 0,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 10
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      },
+      {
+        "file": "s03.body",
+        "matches": true
+      },
+      {
+        "file": "s03.txt",
+        "matches": true
+      }
+    ],
+    "task": "H03",
+    "arm": "B",
+    "label": "P15",
+    "elapsed": 41.36924409866333,
+    "start": 1798643399.8347049,
+    "end": 1798643441.203949,
+    "expired": false,
+    "complete": true,
+    "captures": 3,
+    "attempts": 3,
+    "gate_pass": true,
+    "gate_attempts": 1,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 9
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 9
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      }
+    ],
+    "task": "H04",
+    "arm": "A",
+    "label": "P13",
+    "elapsed": 24.845372676849365,
+    "start": 1798643421.18223,
+    "end": 1798643446.0276027,
+    "expired": false,
+    "complete": true,
+    "captures": 1,
+    "attempts": 1,
+    "gate_pass": null,
+    "gate_attempts": 0,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 9
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 6
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 4
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      }
+    ],
+    "task": "H04",
+    "arm": "B",
+    "label": "P12",
+    "elapsed": 27.151013135910034,
+    "start": 1798643413.2199948,
+    "end": 1798643440.371008,
+    "expired": false,
+    "complete": true,
+    "captures": 1,
+    "attempts": 1,
+    "gate_pass": true,
+    "gate_attempts": 1,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 9
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 6
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 6
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      },
+      {
+        "file": "s03.body",
+        "matches": true
+      },
+      {
+        "file": "s03.txt",
+        "matches": true
+      },
+      {
+        "file": "s04.body",
+        "matches": true
+      },
+      {
+        "file": "s04.txt",
+        "matches": true
+      },
+      {
+        "file": "s05.body",
+        "matches": true
+      },
+      {
+        "file": "s05.txt",
+        "matches": true
+      }
+    ],
+    "task": "H05",
+    "arm": "A",
+    "label": "P17",
+    "elapsed": 43.58616399765015,
+    "start": 1798643421.3685365,
+    "end": 1798643464.9547005,
+    "expired": false,
+    "complete": true,
+    "captures": 5,
+    "attempts": 5,
+    "gate_pass": null,
+    "gate_attempts": 0,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 8
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 7
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      },
+      {
+        "file": "s03.body",
+        "matches": true
+      },
+      {
+        "file": "s03.txt",
+        "matches": true
+      },
+      {
+        "file": "s04.body",
+        "matches": true
+      },
+      {
+        "file": "s04.txt",
+        "matches": true
+      }
+    ],
+    "task": "H05",
+    "arm": "B",
+    "label": "P09",
+    "elapsed": 38.32949686050415,
+    "start": 1798643427.58075,
+    "end": 1798643465.9102468,
+    "expired": false,
+    "complete": true,
+    "captures": 4,
+    "attempts": 4,
+    "gate_pass": true,
+    "gate_attempts": 1,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 10
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 7
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      },
+      {
+        "file": "s03.body",
+        "matches": true
+      },
+      {
+        "file": "s03.txt",
+        "matches": true
+      },
+      {
+        "file": "s04.body",
+        "matches": true
+      },
+      {
+        "file": "s04.txt",
+        "matches": true
+      }
+    ],
+    "task": "H06",
+    "arm": "A",
+    "label": "P04",
+    "elapsed": 45.7070529460907,
+    "start": 1798643473.0696962,
+    "end": 1798643518.7767491,
+    "expired": false,
+    "complete": true,
+    "captures": 4,
+    "attempts": 4,
+    "gate_pass": null,
+    "gate_attempts": 0,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 12
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 9
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      },
+      {
+        "file": "s03.body",
+        "matches": true
+      },
+      {
+        "file": "s03.txt",
+        "matches": true
+      }
+    ],
+    "task": "H06",
+    "arm": "B",
+    "label": "P11",
+    "elapsed": 46.21952152252197,
+    "start": 1798643467.1978567,
+    "end": 1798643513.4173782,
+    "expired": false,
+    "complete": true,
+    "captures": 3,
+    "attempts": 3,
+    "gate_pass": true,
+    "gate_attempts": 1,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 10
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 12
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 9
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      }
+    ],
+    "task": "H07",
+    "arm": "A",
+    "label": "P02",
+    "elapsed": 28.238749027252197,
+    "start": 1798643482.3206286,
+    "end": 1798643510.5593777,
+    "expired": false,
+    "complete": true,
+    "captures": 2,
+    "attempts": 2,
+    "gate_pass": null,
+    "gate_attempts": 0,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 12
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      }
+    ],
+    "task": "H07",
+    "arm": "B",
+    "label": "P14",
+    "elapsed": 25.18508768081665,
+    "start": 1798643484.642584,
+    "end": 1798643509.8276718,
+    "expired": false,
+    "complete": true,
+    "captures": 2,
+    "attempts": 2,
+    "gate_pass": true,
+    "gate_attempts": 1,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 12
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      }
+    ],
+    "task": "H08",
+    "arm": "A",
+    "label": "P03",
+    "elapsed": 22.739251136779785,
+    "start": 1798643525.8328729,
+    "end": 1798643548.572124,
+    "expired": false,
+    "complete": true,
+    "captures": 2,
+    "attempts": 2,
+    "gate_pass": null,
+    "gate_attempts": 0,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 3
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 7
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 12
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      }
+    ],
+    "task": "H08",
+    "arm": "B",
+    "label": "P05",
+    "elapsed": 24.046085357666016,
+    "start": 1798643490.072064,
+    "end": 1798643514.1181493,
+    "expired": false,
+    "complete": true,
+    "captures": 2,
+    "attempts": 2,
+    "gate_pass": true,
+    "gate_attempts": 1,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 3
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 7
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 12
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      }
+    ],
+    "task": "H09",
+    "arm": "A",
+    "label": "P10",
+    "elapsed": 25.180737495422363,
+    "start": 1798643534.1972566,
+    "end": 1798643559.377994,
+    "expired": false,
+    "complete": true,
+    "captures": 2,
+    "attempts": 2,
+    "gate_pass": null,
+    "gate_attempts": 0,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 7
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 7
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      }
+    ],
+    "task": "H09",
+    "arm": "B",
+    "label": "P20",
+    "elapsed": 27.97840166091919,
+    "start": 1798643538.3722026,
+    "end": 1798643566.3506043,
+    "expired": false,
+    "complete": true,
+    "captures": 2,
+    "attempts": 2,
+    "gate_pass": true,
+    "gate_attempts": 1,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 11
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 7
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 7
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      },
+      {
+        "file": "s03.body",
+        "matches": true
+      },
+      {
+        "file": "s03.txt",
+        "matches": true
+      }
+    ],
+    "task": "H10",
+    "arm": "A",
+    "label": "P16",
+    "elapsed": 28.703753232955933,
+    "start": 1798643550.4802403,
+    "end": 1798643579.1839936,
+    "expired": false,
+    "complete": true,
+    "captures": 3,
+    "attempts": 3,
+    "gate_pass": null,
+    "gate_attempts": 0,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 6
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 12
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 6
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  },
+  {
+    "handoff_exists": true,
+    "draft_changes": false,
+    "all_capture_hashes_match": true,
+    "capture_checks": [
+      {
+        "file": "s01.body",
+        "matches": true
+      },
+      {
+        "file": "s01.txt",
+        "matches": true
+      },
+      {
+        "file": "s02.body",
+        "matches": true
+      },
+      {
+        "file": "s02.txt",
+        "matches": true
+      },
+      {
+        "file": "s03.body",
+        "matches": true
+      },
+      {
+        "file": "s03.txt",
+        "matches": true
+      }
+    ],
+    "task": "H10",
+    "arm": "B",
+    "label": "P01",
+    "elapsed": 35.11373996734619,
+    "start": 1798643546.3932076,
+    "end": 1798643581.5069475,
+    "expired": false,
+    "complete": true,
+    "captures": 3,
+    "attempts": 3,
+    "gate_pass": true,
+    "gate_attempts": 1,
+    "gate_refusals": 0,
+    "checks": [
+      {
+        "item": 1,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 10
+      },
+      {
+        "item": 2,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 12
+      },
+      {
+        "item": 3,
+        "url_exact": true,
+        "quote_present": true,
+        "unchanged": true,
+        "quote_words": 6
+      }
+    ],
+    "score": 3,
+    "material_integrity_errors": 0,
+    "quote_budget_ok": true
+  }
+]
