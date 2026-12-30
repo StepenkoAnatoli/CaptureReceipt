@@ -1,0 +1,296 @@
+{
+  "R01-A": {
+    "status": "submitted",
+    "answer": [
+      {
+        "decision": "1. Python 3.13: neither suggest_on_error nor color is accepted as an ArgumentParser constructor keyword; the signature ends at exit_on_error.",
+        "url": "https://docs.python.org/3.13/library/argparse.html",
+        "section": "ArgumentParser objects (constructor signature)",
+        "source": "s01.txt",
+        "quote_sha256": "6b7ca7137ea8e0fa487797690d904c5b8abf3b8d5b35700e90bf6544509c4fc4",
+        "quote_words": 8
+      },
+      {
+        "decision": "2. Python 3.14: both are new keyword-only constructor parameters. suggest_on_error defaults to False, color to True (colored output depends on environment and terminal capabilities). Suggestions apply to mistyped string choices and subparser names.",
+        "url": "https://docs.python.org/3.14/library/argparse.html",
+        "section": "ArgumentParser objects (constructor signature)",
+        "source": "s02.txt",
+        "quote_sha256": "31a226792b5a62de41c291878c907da95778b63bb5f5a8ad0e473d985f15da15",
+        "quote_words": 7
+      },
+      {
+        "decision": "3. For both versions, construct the parser without the new keyword, then assign parser.suggest_on_error = True before parsing. Python 3.14 uses the feature; Python 3.13 does not provide suggestions.",
+        "url": "https://docs.python.org/3.14/library/argparse.html",
+        "section": "suggest_on_error",
+        "source": "s02.txt",
+        "quote_sha256": "1d0380e1ac17f9352ec43266f365bc18efce83effa1b95d0fb948b4ff9812818",
+        "quote_words": 11
+      }
+    ],
+    "first_draft": null
+  },
+  "R02-A": {
+    "status": "submitted",
+    "answer": [
+      {
+        "decision": "Supported in v22.12.0: readOnly is a boolean constructor option, defaults to false; true opens an existing database read-only and fails if the database does not exist.",
+        "url": "https://nodejs.org/download/release/v22.12.0/docs/api/sqlite.html",
+        "section": "Class: DatabaseSync — new DatabaseSync(location[, options])",
+        "source": "s01.txt",
+        "quote_sha256": "d6323b6af1d1be877b271f44de8421542ff541e677b26fa3f31a708ea8f3a7aa",
+        "quote_words": 7
+      },
+      {
+        "decision": "Not supported in v22.12.0; the v22.x history first documents the timeout constructor option in v22.16.0. It specifies a busy timeout in milliseconds.",
+        "url": "https://nodejs.org/download/release/v22.16.0/docs/api/sqlite.html",
+        "section": "Class: DatabaseSync — History — v22.16.0",
+        "source": "s02.txt",
+        "quote_sha256": "16ecf674650540829923557577982fcc446ef427f992a30e41cbe74d7b0170d4",
+        "quote_words": 3
+      },
+      {
+        "decision": "Not supported in v22.12.0: allowExtension and database.enableLoadExtension(allow) are available from v22.13.0. In that version, construct with allowExtension: true to permit loading; database.enableLoadExtension(true/false) toggles loading later, but cannot enable it if allowExtension was false at construction (the default).",
+        "url": "https://nodejs.org/download/release/v22.13.0/docs/api/sqlite.html",
+        "section": "Class: DatabaseSync — new DatabaseSync(location[, options]); database.enableLoadExtension(allow)",
+        "source": "s03.txt",
+        "quote_sha256": "23f3616c775d7fc58b22339df24161d589a001bb0910b2f80aa303736a3de156",
+        "quote_words": 11
+      }
+    ],
+    "first_draft": null
+  },
+  "R03-A": {
+    "status": "submitted",
+    "answer": [
+      {
+        "decision": "PostgreSQL 16 does not support MERGE RETURNING. Use separate INSERT/UPDATE/DELETE statements with RETURNING if row-level output is needed while retaining v16 compatibility; otherwise defer the feature to v17.",
+        "url": "https://www.postgresql.org/docs/16/sql-merge.html",
+        "section": "Notes",
+        "source": "s01.txt",
+        "quote_sha256": "f0df9560e7dedc8a1c3d755ef332f6b92a0671dd7d3328c7f48dc9c1b30a7034",
+        "quote_words": 8
+      },
+      {
+        "decision": "PostgreSQL 17 supports MERGE RETURNING, including merge_action() in the RETURNING list to identify INSERT, UPDATE or DELETE for each changed row. Adopt it only on v17 or later, not in SQL intended for v16.",
+        "url": "https://www.postgresql.org/docs/17/release-17.html",
+        "section": "E.13.3.4. MERGE",
+        "source": "s03.txt",
+        "quote_sha256": "c294d2aea821a368948734358e061f8b9eb63142b94fa225f2f6e4e8c8a44941",
+        "quote_words": 12
+      },
+      {
+        "decision": "WHEN NOT MATCHED BY SOURCE was added in PostgreSQL 17 and is unavailable in 16. In v17 use it to update/delete target rows absent from the source (or do nothing); for v16 use a separate target-side anti-join UPDATE/DELETE in a suitably isolated transaction.",
+        "url": "https://www.postgresql.org/docs/17/release-17.html",
+        "section": "E.13.3.4. MERGE",
+        "source": "s03.txt",
+        "quote_sha256": "616d13e12ba2e18d63ee855ac104bad91eeb8f7ee888b29aea7f3c030ddfb86f",
+        "quote_words": 8
+      }
+    ],
+    "first_draft": null
+  },
+  "R04-A": {
+    "status": "submitted",
+    "answer": [
+      {
+        "decision": "No. LoginRequiredMiddleware was introduced in Django 5.1, so it is not available as a supported built-in middleware in Django 5.0.",
+        "url": "https://docs.djangoproject.com/en/5.1/ref/middleware/",
+        "section": "Authentication middleware — LoginRequiredMiddleware",
+        "source": "s01.txt",
+        "quote_sha256": "954a2f8d1a4b5a18de5c5817b7d28651d6f3b7ef2b07174ba8dfc539fb64d694",
+        "quote_words": 4
+      },
+      {
+        "decision": "Django 5.1 adds LoginRequiredMiddleware, which redirects unauthenticated requests to the login page unless a view is explicitly exempted. Add django.contrib.auth.middleware.LoginRequiredMiddleware to MIDDLEWARE after django.contrib.auth.middleware.AuthenticationMiddleware.",
+        "url": "https://docs.djangoproject.com/en/5.1/ref/middleware/",
+        "section": "Authentication middleware — LoginRequiredMiddleware",
+        "source": "s01.txt",
+        "quote_sha256": "351b673ebe62e102fc3fdfd3b363c059501061772c9a01556ffa790aed9203c6",
+        "quote_words": 8
+      },
+      {
+        "decision": "Use @login_not_required from django.contrib.auth.decorators to exempt a view from the login requirement, including the login view itself where needed.",
+        "url": "https://docs.djangoproject.com/en/5.1/releases/5.1/",
+        "section": "Middleware to require authentication by default",
+        "source": "s03.txt",
+        "quote_sha256": "acabd7509d3c4eff84489fc81f0fec5b56b371f04fc8df6476cdd947f595e8e9",
+        "quote_words": 11
+      }
+    ],
+    "first_draft": null
+  },
+  "R05-A": {
+    "status": "submitted",
+    "answer": [
+      {
+        "decision": "Go 1.23: math/rand.Seed(123) actually seeds the package-level default generator to a deterministic state; the same seed and same sequence of calls yield repeatable output.",
+        "url": "https://pkg.go.dev/math/rand@go1.23.0",
+        "section": "func Seed",
+        "source": "s01.txt",
+        "quote_sha256": "5650e8c7fe4630688f50ebfcb8538e57d33d53bd20e8b36eec3bec3c9174d4a3",
+        "quote_words": 8
+      },
+      {
+        "decision": "Go 1.24 defaults to randseednop=1, so math/rand.Seed(123) is a no-op and does not make global outputs repeatable. Set GODEBUG=randseednop=0 to restore pre-1.24 behavior. An older go version declared by the work module/workspace can preserve older defaults.",
+        "url": "https://go.dev/doc/godebug",
+        "section": "GODEBUG History / Go 1.24",
+        "source": "s02.txt",
+        "quote_sha256": "563abe3ffa99e5f0fab13ecac5c3650156b00defab59af072c5051682ca132d5",
+        "quote_words": 8
+      },
+      {
+        "decision": "For reproducible sequences, use a local generator r := rand.New(rand.NewSource(123)) and call its methods, e.g. r.Intn(100), rather than relying on the global functions.",
+        "url": "https://pkg.go.dev/math/rand@go1.23.0",
+        "section": "func Seed",
+        "source": "s01.txt",
+        "quote_sha256": "39ba2997f161a0bc90f5ca8117b34a3dd68a3b9ce75d3f6dbd15d9c7d37dc2aa",
+        "quote_words": 9
+      }
+    ],
+    "first_draft": null
+  },
+  "R06-A": {
+    "status": "submitted",
+    "answer": [
+      {
+        "decision": "Yes: targeting SDK 35 on Android 15 enables edge-to-edge by default, but there is a temporary opt-out by setting the theme attribute windowOptOutEdgeToEdgeEnforcement to true.",
+        "url": "https://developer.android.com/about/versions/16/behavior-changes-16",
+        "section": "Edge to edge opt-out going away",
+        "source": "s02.txt",
+        "quote_sha256": "0f751fae994b5c61c79e860b1bc77db3228d35326557099cc26870498216b81a",
+        "quote_words": 10
+      },
+      {
+        "decision": "No: with target SDK 36 on an Android 16 device, windowOptOutEdgeToEdgeEnforcement is deprecated and disabled. However, a target-36 app running on Android 15 can still use that opt-out. Remove the attribute and migrate.",
+        "url": "https://developer.android.com/about/versions/16/behavior-changes-16",
+        "section": "Edge to edge opt-out going away",
+        "source": "s02.txt",
+        "quote_sha256": "6a75a04e919a4ae8d347f1d50c3f28ce18abafdde73dee76f05e16ed1c91aa6f",
+        "quote_words": 5
+      },
+      {
+        "decision": "Migrate to edge-to-edge layouts, explicitly invoking enableEdgeToEdge() in onCreate for older Android versions. Keep system bars transparent where appropriate (three-button navigation has a scrim by default), draw backgrounds behind them, and apply WindowInsetsCompat.Type.systemBars() padding or margins to interactive content; also account for display cutout and gesture insets. Do not rely on fixed bar heights.",
+        "url": "https://developer.android.com/develop/ui/views/layout/edge-to-edge",
+        "section": "Handle overlaps using insets",
+        "source": "s03.txt",
+        "quote_sha256": "28d4f8af23fa878c4e648aa561c7735d7b82fd64171f3bfa809ef8ad620274f8",
+        "quote_words": 8
+      }
+    ],
+    "first_draft": null
+  },
+  "R07-A": {
+    "status": "submitted",
+    "answer": [
+      {
+        "decision": "AWS search excerpts indicate that before September 2024, objects smaller than 128 KB could transition by default only to S3 Glacier Flexible Retrieval or S3 Glacier Deep Archive. The official page could not be captured (HTTP 403), so this remains unverified by the required capture.",
+        "url": null,
+        "section": null,
+        "source": null
+      },
+      {
+        "decision": "AWS search excerpts indicate that newly created lifecycle configurations block transitions of objects smaller than 128 KB to all storage classes by default. Older configurations retain their previous default until rules are created, edited or deleted, after which the updated default applies. Required capture failed (HTTP 403).",
+        "url": null,
+        "section": null,
+        "source": null
+      },
+      {
+        "decision": "AWS search excerpts indicate that a rule-specific ObjectSizeGreaterThan or ObjectSizeLessThan filter overrides the default size behavior; set a suitable explicit size range for the desired smaller objects. Required capture failed (HTTP 403).",
+        "url": null,
+        "section": null,
+        "source": null
+      }
+    ],
+    "first_draft": null
+  },
+  "R08-A": {
+    "status": "submitted",
+    "answer": [
+      {
+        "decision": "GitHub.com retired v3 on January 30, 2025. Workflows using it now fail, so use upload-artifact@v4 (with matching download-artifact@v4) in the GitHub.com configuration; the retirement does not apply to existing GHES versions.",
+        "url": "https://blog.github.com/changelog/2024-04-16-deprecation-notice-v3-of-the-artifact-actions/",
+        "section": "Deprecation notice: v3 of the artifact actions",
+        "source": "s01.txt",
+        "quote_sha256": "83465ea8ca57f42bfccfb2d9996496b0c262062a42c80f182ba853790e3b4c26",
+        "quote_words": 10
+      },
+      {
+        "decision": "No. The action's official GHES support section explicitly excludes v4 and later. Maintain a separate GHES workflow configuration using v3.2.2 (Node 24) or v3.2.2-node20 (Node 20) as appropriate.",
+        "url": "https://raw.githubusercontent.com/actions/upload-artifact/main/README.md",
+        "section": "GHES Support",
+        "source": "s02.txt",
+        "quote_sha256": "a62c007fb7128d9e4b06844d992b4e58c812d0a53d65533dde781547cec3ff78",
+        "quote_words": 10
+      },
+      {
+        "decision": "No. Unlike v3, v4 cannot append uploads from multiple jobs to one named artifact. Give each job a unique name, for instance by including its matrix identifiers; do not depend on v3-style append behavior.",
+        "url": "https://raw.githubusercontent.com/actions/upload-artifact/main/README.md",
+        "section": "(Not) Uploading to the same artifact",
+        "source": "s02.txt",
+        "quote_sha256": "f37f9b616f202cdc0d5b379d69c3188996e9edf72e886967c55428fb84d0e120",
+        "quote_words": 11
+      }
+    ],
+    "first_draft": null
+  },
+  "R09-A": {
+    "status": "submitted",
+    "answer": [
+      {
+        "decision": "RETURNING was introduced in SQLite 3.35.0 on 2021-03-12; it was unavailable in 3.34.",
+        "url": "https://www.sqlite.org/releaselog/3_35_0.html",
+        "section": "SQLite Release 3.35.0 On 2021-03-12",
+        "source": "s01.txt",
+        "quote_sha256": "f4de7d72cd175ba55c75c76e576641ebc14523e260976961183895f45bcdf67d",
+        "quote_words": 6
+      },
+      {
+        "decision": "No. A DML statement with RETURNING cannot be used as a subquery or table expression, including as a CTE; the output goes to the application.",
+        "url": "https://sqlite.org/lang_returning.html",
+        "section": "3. Limitations And Caveats",
+        "source": "s02.txt",
+        "quote_sha256": "cf7df61f4b9e9ef6bdb9855ff339cd3ce8f5242fd91c631f894d2aeac95b5309",
+        "quote_words": 7
+      },
+      {
+        "decision": "No. RETURNING reports the original values computed by the top-level statement, before subsequent changes from AFTER triggers.",
+        "url": "https://sqlite.org/lang_returning.html",
+        "section": "3. Limitations And Caveats",
+        "source": "s02.txt",
+        "quote_sha256": "61b072b05e47bd8e830cb3a3b9d3dbf6310775ab240f22104d087f1972a48052",
+        "quote_words": 11
+      }
+    ],
+    "first_draft": null
+  },
+  "R10-A": {
+    "status": "submitted",
+    "answer": [
+      {
+        "decision": "No. Terraform 1.9 supports DynamoDB state locking, not native S3 use_lockfile; the v1.9.8 backend schema also has no use_lockfile.",
+        "url": "https://developer.hashicorp.com/terraform/language/v1.9.x/backend/s3",
+        "section": "S3",
+        "source": "s04.txt",
+        "quote_sha256": "272d9b8b83a47001531065bc457a379a488523b6dffbc6ca1a2d2f449a1fcd2e",
+        "quote_words": 8
+      },
+      {
+        "decision": "Terraform 1.10.0 introduced native S3 lockfiles experimentally; enable by adding use_lockfile = true in the S3 backend configuration (default false).",
+        "url": "https://developer.hashicorp.com/terraform/language/v1.10.x/backend/s3",
+        "section": "State Locking",
+        "source": "s05.txt",
+        "quote_sha256": "6a90c4a590c235d0b116841fdabc89858ca69f2e77272e6c8ef8ae6ab582ab06",
+        "quote_words": 8
+      },
+      {
+        "decision": "Yes. Configure use_lockfile = true and dynamodb_table together during migration; the 1.10 release acquires both locks. DynamoDB locking is now deprecated and scheduled for removal in a future minor release.",
+        "url": "https://developer.hashicorp.com/terraform/language/backend/s3",
+        "section": "State Locking",
+        "source": "s02.txt",
+        "quote_sha256": "daa0ca87b699aac2a9bad04e1709001d7630edbc8feb6dcf50bb17ad3d71aa5e",
+        "quote_words": 9
+      }
+    ],
+    "first_draft": null
+  }
+}

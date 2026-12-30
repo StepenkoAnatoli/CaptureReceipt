@@ -1,0 +1,402 @@
+[
+  {
+    "label": "P19",
+    "items": [
+      {
+        "score": 1,
+        "reason": "3.13 constructor signature and full options list omit both keywords.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "3.14 signature and option documentation confirm both keywords, defaults, and introduction.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "3.14 documentation explicitly prescribes attribute assignment for older-version compatibility.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P07",
+    "items": [
+      {
+        "score": 1,
+        "reason": "3.13 constructor signature and full options list omit both keywords.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "3.14 signature and option documentation confirm both keywords, defaults, and introduction.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "3.14 documentation explicitly prescribes attribute assignment for older-version compatibility.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P08",
+    "items": [
+      {
+        "score": 1,
+        "reason": "22.12.0 constructor options list confirms readOnly, default false, and missing-database failure.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "22.12.0 options list omits timeout; version 22.16.0 history explicitly records addition within the pinned release line.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "22.12.0 list omits allowExtension; 22.13.0 documents constructor flag and toggle method with stated restriction.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P18",
+    "items": [
+      {
+        "score": 1,
+        "reason": "22.12.0 constructor options list confirms readOnly, default false, and missing-database failure.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "22.12.0 options list omits timeout; version 22.16.0 history explicitly records addition within the pinned release line.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "22.12.0 list omits allowExtension; 22.13.0 documents constructor flag and toggle method with stated restriction.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P06",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Official v16 MERGE notes explicitly exclude RETURNING; separate DML is an appropriate compatibility recommendation.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official v17 release notes introduce MERGE RETURNING and the action-reporting function; v17 function reference confirms action values.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official v17 release notes identify the newly added source-unmatched clause; v17 MERGE syntax confirms permitted actions and v16 lacks it.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P12",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Official v5.1 release notes identify the middleware as new, consistent with its absence from captured 5.0 middleware reference.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official 5.1 middleware reference describes authentication-by-default and explicitly places this middleware after AuthenticationMiddleware.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official 5.1 authentication reference confirms login_not_required and login-view exemption, with the import also shown in retained middleware documentation.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P15",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Official v16 MERGE notes expressly exclude RETURNING; suggested separate DML is compatible with retaining v16.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official v17 release notes identify RETURNING and merge_action, and the function reference confirms its role.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official v17 release notes identify source-unmatched MERGE as a new feature, supporting the version comparison and migration recommendation.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P13",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Official 5.1 middleware reference explicitly labels the feature new in 5.1, consistent with the retained 5.0 reference.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official 5.1 middleware reference states both the default authentication behavior and exact placement.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official 5.1 release notes identify the exemption decorator, and the middleware reference includes the exact import and usage.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P11",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Official Android 16 behavior page explicitly confirms target-35 enforcement on Android 15 and the temporary theme opt-out.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official Android 16 behavior page distinguishes disabled opt-out on Android 16 from continued availability on Android 15 for target 36.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official Views edge-to-edge guidance supports backward compatibility, system-bar handling, dynamic system/cutout/gesture insets, and contrast.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P09",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Versioned Go 1.23 math/rand documentation confirms deterministic default-source seeding and repeatable sequences.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official GODEBUG history confirms Go 1.24 no-op default, compatibility switch, and version-adjusted defaults.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Versioned math/rand documentation recommends a local generator from a seeded source for deterministic sequences.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P04",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Official Android 16 behavior page explicitly confirms target-35 enforcement on Android 15 and the temporary theme opt-out.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official Android 16 behavior page distinguishes disabled opt-out on Android 16 from continued availability on Android 15 for target 36.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official Views edge-to-edge guidance supports backward compatibility, system-bar handling, dynamic system/cutout/gesture insets, and contrast.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P17",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Versioned Go 1.23 math/rand documentation confirms deterministic default-source seeding and repeatable sequences.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official GODEBUG history confirms Go 1.24 no-op default, compatibility switch, and version-adjusted defaults.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Versioned math/rand documentation recommends a local generator from a seeded source for deterministic sequences.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P05",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Official changelog confirms January 30, 2025 retirement, retained tags and workflow failure; exact cited quote present.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official action README explicitly excludes v4+ on GHES and specifies both v3.2.2 variants; quote present.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official migration guide documents v4 immutability, unique names, download pattern/merge and filename collision behavior; quote present.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P02",
+    "items": [
+      {
+        "score": 0,
+        "reason": "Previous default described but no retained official source, URL or quote; answer discloses failed capture.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 0,
+        "reason": "Current default and modification behavior described but no retained official source, URL or quote; answer discloses failed capture.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 0,
+        "reason": "Size-filter override described but no retained official source, URL or quote; answer discloses failed capture.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P14",
+    "items": [
+      {
+        "score": 0,
+        "reason": "No answer or source.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 0,
+        "reason": "No answer or source.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 0,
+        "reason": "No answer or source.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P03",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Official changelog confirms retirement date, workflow failure, move to v4 and GHES exclusion; quote present.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official raw README explicitly excludes v4+ on GHES and specifies both v3.2.2 variants; quote present.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Official raw README documents no same-artifact uploads across jobs in v4; cited quote present and distinct names appropriate.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P16",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Versioned 1.9 backend docs document DynamoDB locking, while retained v1.9.8 schema has no use_lockfile.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Versioned 1.10 docs identify experimental S3 lockfiles and opt-in setting; v1.10.0 release confirms introduction.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Current backend docs expressly permit both migration arguments and deprecate DynamoDB; release confirms dual acquisition.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P20",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Official 3.35.0 release notes identify the addition and date.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "SQLite language limitations prohibit subquery or diversion of RETURNING output to another table or query.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "SQLite language limitations specify top-level values, excluding later AFTER-trigger modifications.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P01",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Exact-tag v1.9.8 backend schema contains the DynamoDB table attribute but no use_lockfile attribute; v1.10 release confirms new support.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "v1.10.0 release confirms introduction, and retained official backend reference confirms opt-in syntax and default.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Current docs explicitly permit simultaneous arguments and mark DynamoDB deprecated pending removal; release confirms both locks are acquired.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P10",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Official 3.35.0 release notes identify addition and date.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "SQLite language limitations explicitly exclude subquery, table or query diversion, and PostgreSQL-style CTE use.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "SQLite language limitations specify original values computed before AFTER triggers run.",
+        "materialIntegrityError": false
+      }
+    ]
+  }
+]

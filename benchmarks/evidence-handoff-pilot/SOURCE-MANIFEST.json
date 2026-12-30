@@ -1,0 +1,602 @@
+{
+  "H01-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://pandas.pydata.org/pandas-docs/version/2.2/whatsnew/v2.2.0.html",
+      "url": "https://pandas.pydata.org/pandas-docs/version/2.2/whatsnew/v2.2.0.html",
+      "retrievedAt": "2026-12-30T15:09:23Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "e7dd28718e1b0858fb3021bbcc3aa61f8bd3c5b0c3a5b1085efc12468236195c",
+      "textSha256": "1cb5c72c7c692b7ff7071aaf8c6474e90c8ca842a1cb0058a11f521a97600bed"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://pandas.pydata.org/pandas-docs/version/3.0/whatsnew/v3.0.0.html",
+      "url": "https://pandas.pydata.org/pandas-docs/version/3.0/whatsnew/v3.0.0.html",
+      "retrievedAt": "2026-12-30T15:09:25Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "acdb554e232e6f3ec26d60aaca82efbeb046c517b655741c2f9ed911e0033c14",
+      "textSha256": "5ed3b97179593298a38df54d89520eb151205e0b9d8e2b4b8f62e3ea5fc115e9"
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+      "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+      "retrievedAt": "2026-12-30T15:09:28Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "246034bb192fa1b7b5c90ce99b6d6e9bb73e9971c8600085684b56764dd858a0",
+      "textSha256": "66a9f81dcdc563261c530a8fde4dae589973360dae3128876ad1f4dba7e78009"
+    }
+  ],
+  "H01-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://pandas.pydata.org/pandas-docs/version/2.2/whatsnew/v2.2.0.html",
+      "url": "https://pandas.pydata.org/pandas-docs/version/2.2/whatsnew/v2.2.0.html",
+      "retrievedAt": "2026-12-30T15:09:25Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "e7dd28718e1b0858fb3021bbcc3aa61f8bd3c5b0c3a5b1085efc12468236195c",
+      "textSha256": "1cb5c72c7c692b7ff7071aaf8c6474e90c8ca842a1cb0058a11f521a97600bed"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+      "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+      "retrievedAt": "2026-12-30T15:09:28Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "246034bb192fa1b7b5c90ce99b6d6e9bb73e9971c8600085684b56764dd858a0",
+      "textSha256": "66a9f81dcdc563261c530a8fde4dae589973360dae3128876ad1f4dba7e78009"
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://pandas.pydata.org/pandas-docs/version/3.0/whatsnew/v3.0.0.html",
+      "url": "https://pandas.pydata.org/pandas-docs/version/3.0/whatsnew/v3.0.0.html",
+      "retrievedAt": "2026-12-30T15:09:31Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "acdb554e232e6f3ec26d60aaca82efbeb046c517b655741c2f9ed911e0033c14",
+      "textSha256": "5ed3b97179593298a38df54d89520eb151205e0b9d8e2b4b8f62e3ea5fc115e9"
+    }
+  ],
+  "H02-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0.html",
+      "url": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0.html",
+      "retrievedAt": "2026-12-30T15:09:35Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "56aa731fc5b335a836eb31ad3e85337929505d2c3c2f2fa76cb1256825b19d07",
+      "textSha256": "33dfcfabc1a2adbdb0dccf32ce1eb5c605397afef36b7b402a8e4ea285a66b78"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://doc.rust-lang.org/cargo/reference/manifest.html",
+      "url": "https://doc.rust-lang.org/cargo/reference/manifest.html",
+      "retrievedAt": "2026-12-30T15:09:39Z",
+      "contentType": "text/html",
+      "rawSha256": "5f8b5c1613fced3ba5a3059b301a553d7b7935c6346487e87e28bc3185146341",
+      "textSha256": "09204867dda6aa80d60106afed51ff58d52786c2cc994b049b855308f20b6b71"
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://doc.rust-lang.org/stable/cargo/commands/cargo-fix.html",
+      "url": "https://doc.rust-lang.org/stable/cargo/commands/cargo-fix.html",
+      "retrievedAt": "2026-12-30T15:09:43Z",
+      "contentType": "text/html",
+      "rawSha256": "abe08a7b35aeca284a17fc40d25220499ca7fd8ae9d58e81cad72dd55d7c512c",
+      "textSha256": "7ec8b0cd3233a78a3685bc72e6aebabc7e094fb0fc9e6f844b4951f9b93f9b91"
+    },
+    {
+      "capture": "s04.txt",
+      "raw": "s04.body",
+      "requestedUrl": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/",
+      "url": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/",
+      "retrievedAt": "2026-12-30T15:09:47Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "639057003f6e848a9a0c441ebf831ae85594de30e69db4774adde91e6917e265",
+      "textSha256": "2286f26d9fa40e3ea6ba3e53f0e6ff44889ff56637d71f4c1d508fabd290f88b"
+    },
+    {
+      "capture": "s05.txt",
+      "raw": "s05.body",
+      "requestedUrl": "https://doc.rust-lang.org/edition-guide/rust-2024/index.html",
+      "url": "https://doc.rust-lang.org/edition-guide/rust-2024/index.html",
+      "retrievedAt": "2026-12-30T15:09:49Z",
+      "contentType": "text/html",
+      "rawSha256": "e114f109ecbbce96fa2236b32640016d5147fd6561c754cdf26a0e0d350ecd58",
+      "textSha256": "894fe8721c45ab148c4f3322903caad9154d9d73a45872193dd2d0e7ed2c523f"
+    }
+  ],
+  "H02-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/",
+      "url": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/",
+      "retrievedAt": "2026-12-30T15:09:34Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "639057003f6e848a9a0c441ebf831ae85594de30e69db4774adde91e6917e265",
+      "textSha256": "2286f26d9fa40e3ea6ba3e53f0e6ff44889ff56637d71f4c1d508fabd290f88b"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://doc.rust-lang.org/cargo/reference/manifest.html",
+      "url": "https://doc.rust-lang.org/cargo/reference/manifest.html",
+      "retrievedAt": "2026-12-30T15:09:38Z",
+      "contentType": "text/html",
+      "rawSha256": "5f8b5c1613fced3ba5a3059b301a553d7b7935c6346487e87e28bc3185146341",
+      "textSha256": "09204867dda6aa80d60106afed51ff58d52786c2cc994b049b855308f20b6b71"
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://doc.rust-lang.org/stable/cargo/commands/cargo-fix.html",
+      "url": "https://doc.rust-lang.org/stable/cargo/commands/cargo-fix.html",
+      "retrievedAt": "2026-12-30T15:09:42Z",
+      "contentType": "text/html",
+      "rawSha256": "abe08a7b35aeca284a17fc40d25220499ca7fd8ae9d58e81cad72dd55d7c512c",
+      "textSha256": "7ec8b0cd3233a78a3685bc72e6aebabc7e094fb0fc9e6f844b4951f9b93f9b91"
+    }
+  ],
+  "H03-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://spec.openapis.org/oas/v3.0.3.html",
+      "url": "https://spec.openapis.org/oas/v3.0.3.html",
+      "retrievedAt": "2026-12-30T15:09:37Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "aa44ce99fca57ea67e9943ab70305565dcf0ce97a516a56ff5bf758a19e7b4de",
+      "textSha256": "4854cff98b0475c80d162fb3e21b7bc0d88bdaa9a55206cdc17216462fa52b5d"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://spec.openapis.org/oas/v3.1.0.html",
+      "url": "https://spec.openapis.org/oas/v3.1.0.html",
+      "retrievedAt": "2026-12-30T15:09:39Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "156788f23f0e3be376b9635f70451535e4280c3227747dbdd1dd6a0e50f61f1b",
+      "textSha256": "863e5881758e91276c18eee0f58d06bd72a6f2f54f535a536f724f30c93bd154"
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://json-schema.org/draft/2020-12/json-schema-validation",
+      "url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+      "retrievedAt": "2026-12-30T15:09:50Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "dc4f96d5318b0eff73d686591e6b4eafa83e47ce365eaebea4d4e587bafd0764",
+      "textSha256": "6dea4bdc547c86dd00a7a5a77b1dd91f92424efa6a1ab650d8eb7fb1653d06b5"
+    }
+  ],
+  "H03-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://spec.openapis.org/oas/v3.0.3.html",
+      "url": "https://spec.openapis.org/oas/v3.0.3.html",
+      "retrievedAt": "2026-12-30T15:10:13Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "aa44ce99fca57ea67e9943ab70305565dcf0ce97a516a56ff5bf758a19e7b4de",
+      "textSha256": "4854cff98b0475c80d162fb3e21b7bc0d88bdaa9a55206cdc17216462fa52b5d"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://spec.openapis.org/oas/v3.1.0.html",
+      "url": "https://spec.openapis.org/oas/v3.1.0.html",
+      "retrievedAt": "2026-12-30T15:10:15Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "156788f23f0e3be376b9635f70451535e4280c3227747dbdd1dd6a0e50f61f1b",
+      "textSha256": "863e5881758e91276c18eee0f58d06bd72a6f2f54f535a536f724f30c93bd154"
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://json-schema.org/draft/2020-12/json-schema-validation.html",
+      "url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+      "retrievedAt": "2026-12-30T15:10:18Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "030c35965461bb16e705860ab7588fe82e09d0c547ba04e54e181d36f80b2373",
+      "textSha256": "6dea4bdc547c86dd00a7a5a77b1dd91f92424efa6a1ab650d8eb7fb1653d06b5"
+    }
+  ],
+  "H04-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "retrievedAt": "2026-12-30T15:10:29Z",
+      "contentType": "text/html",
+      "rawSha256": "d431760660ea44e130f6e919dab216df2d0b3a490567a98089267523368fe1e5",
+      "textSha256": "5b89fc836456730a697d07b02ccce5433f2c44fb7c37e68486c0a3daaeeecffe"
+    }
+  ],
+  "H04-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "retrievedAt": "2026-12-30T15:10:22Z",
+      "contentType": "text/html",
+      "rawSha256": "d431760660ea44e130f6e919dab216df2d0b3a490567a98089267523368fe1e5",
+      "textSha256": "5b89fc836456730a697d07b02ccce5433f2c44fb7c37e68486c0a3daaeeecffe"
+    }
+  ],
+  "H05-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://cmake.org/cmake/help/v3.27/policy/CMP0148.html",
+      "url": "https://cmake.org/cmake/help/v3.27/policy/CMP0148.html",
+      "retrievedAt": "2026-12-30T15:10:32Z",
+      "contentType": "text/html",
+      "rawSha256": "c2bff9989163211f341b7cada7a8c5fc245e1ab3813978a9d5b138765bc07346",
+      "textSha256": "2e408419d886cc16df27c1f0482b31276c2de869966f480cc30ea552648b65e9"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://cmake.org/cmake/help/v3.26/module/FindPythonInterp.html",
+      "url": "https://cmake.org/cmake/help/v3.26/module/FindPythonInterp.html",
+      "retrievedAt": "2026-12-30T15:10:39Z",
+      "contentType": "text/html",
+      "rawSha256": "8f0c979b30790a374e4484b4c57e788768e2a3d93b4f7a2eb2e016e1bb0d1261",
+      "textSha256": "a7b1edd18ed0550ee98a0151d855b6effa31d150a6b926414cbb9aba0cf0c006"
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://cmake.org/cmake/help/v3.27/module/FindPython3.html",
+      "url": "https://cmake.org/cmake/help/v3.27/module/FindPython3.html",
+      "retrievedAt": "2026-12-30T15:10:41Z",
+      "contentType": "text/html",
+      "rawSha256": "cc310bed4b15097a8f3c9b3d89d53e62c54a8e63c4723a249d4d76ecca47330a",
+      "textSha256": "58228a4ab79e8c1b62050bbce9a902d1d76944670361b3dff7f9f456a49d02ab"
+    },
+    {
+      "capture": "s04.txt",
+      "raw": "s04.body",
+      "requestedUrl": "https://cmake.org/cmake/help/v3.27/module/FindPython.html",
+      "url": "https://cmake.org/cmake/help/v3.27/module/FindPython.html",
+      "retrievedAt": "2026-12-30T15:10:44Z",
+      "contentType": "text/html",
+      "rawSha256": "afbef719eb8302b7f3c4bb18b7e8a86d42675c0fbb6bf27bbaa5a584dee7d0cc",
+      "textSha256": "7eae319c725c67a9c65899d46fcf457b90f9a0e4791e389a442561ee2b403ab3"
+    },
+    {
+      "capture": "s05.txt",
+      "raw": "s05.body",
+      "requestedUrl": "https://cmake.org/cmake/help/v3.27/module/FindPython2.html",
+      "url": "https://cmake.org/cmake/help/v3.27/module/FindPython2.html",
+      "retrievedAt": "2026-12-30T15:10:46Z",
+      "contentType": "text/html",
+      "rawSha256": "d7822affc6faa8426e1361a023dd5b6ca84baf153770be5515c05fa952b87d65",
+      "textSha256": "e2e23ccc5a4b1c6187b619e946c98fbe7419ad3e65bf96d37f33cae95c2feecb"
+    }
+  ],
+  "H05-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://cmake.org/cmake/help/v3.27/policy/CMP0148.html",
+      "url": "https://cmake.org/cmake/help/v3.27/policy/CMP0148.html",
+      "retrievedAt": "2026-12-30T15:10:39Z",
+      "contentType": "text/html",
+      "rawSha256": "c2bff9989163211f341b7cada7a8c5fc245e1ab3813978a9d5b138765bc07346",
+      "textSha256": "2e408419d886cc16df27c1f0482b31276c2de869966f480cc30ea552648b65e9"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://cmake.org/cmake/help/v3.26/module/FindPythonInterp.html",
+      "url": "https://cmake.org/cmake/help/v3.26/module/FindPythonInterp.html",
+      "retrievedAt": "2026-12-30T15:10:41Z",
+      "contentType": "text/html",
+      "rawSha256": "8f0c979b30790a374e4484b4c57e788768e2a3d93b4f7a2eb2e016e1bb0d1261",
+      "textSha256": "a7b1edd18ed0550ee98a0151d855b6effa31d150a6b926414cbb9aba0cf0c006"
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://cmake.org/cmake/help/v3.27/module/FindPython3.html",
+      "url": "https://cmake.org/cmake/help/v3.27/module/FindPython3.html",
+      "retrievedAt": "2026-12-30T15:10:43Z",
+      "contentType": "text/html",
+      "rawSha256": "cc310bed4b15097a8f3c9b3d89d53e62c54a8e63c4723a249d4d76ecca47330a",
+      "textSha256": "58228a4ab79e8c1b62050bbce9a902d1d76944670361b3dff7f9f456a49d02ab"
+    },
+    {
+      "capture": "s04.txt",
+      "raw": "s04.body",
+      "requestedUrl": "https://cmake.org/cmake/help/v3.27/module/FindPythonInterp.html",
+      "url": "https://cmake.org/cmake/help/v3.27/module/FindPythonInterp.html",
+      "retrievedAt": "2026-12-30T15:10:53Z",
+      "contentType": "text/html",
+      "rawSha256": "fe97e903008506d64b60435dcc409c193b5c27fbe24c3e0b4f973b117303034e",
+      "textSha256": "6fb07649d7ca17716a6e08caf0bd2175c32ec1a36d0b0674cbded02252253d45"
+    }
+  ],
+  "H06-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://git-scm.com/docs/git-init/2.28.0",
+      "url": "https://git-scm.com/docs/git-init/2.28.0",
+      "retrievedAt": "2026-12-30T15:11:23Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "8eac8da95124abcb6d0931741b5dbaf9c997ea086d76bfcf1eb312eaf2c4a58d",
+      "textSha256": "986900649913f63a7d4c7e488e0be5ba971008647edf44a9a0e10315584eaf7c"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://github.com/git/git/blob/master/Documentation/RelNotes/2.28.0.adoc",
+      "url": "https://github.com/git/git/blob/master/Documentation/RelNotes/2.28.0.adoc",
+      "retrievedAt": "2026-12-30T15:11:27Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "26a68069956243fc65e2c41f5f690c921a70d0f2e6479cfbfc96f0c03065fc51",
+      "textSha256": "ed2aa24cf6fb94e52eb5478dc6024beb67407c5d3283f7f83dd3df80ca8de9f3"
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://git-scm.com/docs/git-config/2.28.0",
+      "url": "https://git-scm.com/docs/git-config/2.28.0",
+      "retrievedAt": "2026-12-30T15:11:35Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "58b08703761e5be65d3d21441d78319e046dd32b59a969855bb1877a5ba8d6c7",
+      "textSha256": "fd9f5501064c7385d4c17c95b9b4c0bc42550d50277e657d6e9348d56c2e2381"
+    },
+    {
+      "capture": "s04.txt",
+      "raw": "s04.body",
+      "requestedUrl": "https://git-scm.com/docs/git-init/2.43.0",
+      "url": "https://git-scm.com/docs/git-init/2.43.0",
+      "retrievedAt": "2026-12-30T15:11:37Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "6940b173de2e8d1ac21fa50b9f4ebd9ee1ef8fdbb4cab7a15fad638f4adb09a4",
+      "textSha256": "82431fa466334549bf4a8e1dcadce6f09d56978678745d3fb4af3a0f725ff698"
+    }
+  ],
+  "H06-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://raw.githubusercontent.com/git/git/v2.28.0/Documentation/RelNotes/2.28.0.txt",
+      "url": "https://raw.githubusercontent.com/git/git/v2.28.0/Documentation/RelNotes/2.28.0.txt",
+      "retrievedAt": "2026-12-30T15:11:19Z",
+      "contentType": "text/plain; charset=utf-8",
+      "rawSha256": "4686ae17e7ce8698d1f2574c0bdabec7240399d5e96de5d47c433c72061a4537",
+      "textSha256": "4686ae17e7ce8698d1f2574c0bdabec7240399d5e96de5d47c433c72061a4537"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://git-scm.com/docs/git-init",
+      "url": "https://git-scm.com/docs/git-init",
+      "retrievedAt": "2026-12-30T15:11:21Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "ee670fa7f5b0378a15dfdda2a1d4daa9ef4e22e3a2529406af6f0e8ce0519219",
+      "textSha256": "f7c931d97c31c62f5864d8a2c7ca1ccdd1ea80e22f51a6f74a41fcf2d84ced32"
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://git-scm.com/docs/git-init/2.28.0",
+      "url": "https://git-scm.com/docs/git-init/2.28.0",
+      "retrievedAt": "2026-12-30T15:11:31Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "8eac8da95124abcb6d0931741b5dbaf9c997ea086d76bfcf1eb312eaf2c4a58d",
+      "textSha256": "986900649913f63a7d4c7e488e0be5ba971008647edf44a9a0e10315584eaf7c"
+    }
+  ],
+  "H07-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://docs.docker.com/compose/how-tos/startup-order",
+      "url": "https://docs.docker.com/compose/how-tos/startup-order",
+      "retrievedAt": "2026-12-30T15:11:32Z",
+      "contentType": "text/html",
+      "rawSha256": "4fa0564238e5641ab73d2c163c8577e7ed2259c86ccd4a52cf60cef21904705d",
+      "textSha256": "9e4b62978e71274f9000917392f653b77f26b309e885513a646d16d6c79a710c"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://compose-spec.github.io/compose-spec/workload_spec.html",
+      "url": "https://compose-spec.github.io/compose-spec/workload_spec.html",
+      "retrievedAt": "2026-12-30T15:11:34Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "395d8ef0f9620f2a3e4e7764260b81a76e1bcc8c4e8385081401c8fd3fcf83aa",
+      "textSha256": "2888a6a5ac56e5415ecbef6ae6359163f184f650cea928ce383d619941224bf8"
+    }
+  ],
+  "H07-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://docs.docker.com/compose/how-tos/startup-order/",
+      "url": "https://docs.docker.com/compose/how-tos/startup-order/",
+      "retrievedAt": "2026-12-30T15:11:36Z",
+      "contentType": "text/html",
+      "rawSha256": "4fa0564238e5641ab73d2c163c8577e7ed2259c86ccd4a52cf60cef21904705d",
+      "textSha256": "9e4b62978e71274f9000917392f653b77f26b309e885513a646d16d6c79a710c"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://compose-spec.github.io/compose-spec/workload_spec.html",
+      "url": "https://compose-spec.github.io/compose-spec/workload_spec.html",
+      "retrievedAt": "2026-12-30T15:11:38Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "395d8ef0f9620f2a3e4e7764260b81a76e1bcc8c4e8385081401c8fd3fcf83aa",
+      "textSha256": "2888a6a5ac56e5415ecbef6ae6359163f184f650cea928ce383d619941224bf8"
+    }
+  ],
+  "H08-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://nodejs.org/download/release/v20.11.0/docs/api/esm.html",
+      "url": "https://nodejs.org/download/release/v20.11.0/docs/api/esm.html",
+      "retrievedAt": "2026-12-30T15:12:15Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "020f52fbdf6d0f61e6dcf57f96c635d4ea7ef85a8d33f6be520198283f125c43",
+      "textSha256": "76cc1a3822e1b80ff06a29ddb1e9b56df80bf73fe372608e8da0cd5f88f64940"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+      "url": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+      "retrievedAt": "2026-12-30T15:12:17Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "c5bfb9c9faeb9d718021b3da8ab79eda000cef76f3c2f719977e78959466959e",
+      "textSha256": "22efc76a6accdad177bbe71316830401836e5003e3b5be288efc3e8d8e63c224"
+    }
+  ],
+  "H08-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://nodejs.org/download/release/v20.11.0/docs/api/esm.html",
+      "url": "https://nodejs.org/download/release/v20.11.0/docs/api/esm.html",
+      "retrievedAt": "2026-12-30T15:11:42Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "020f52fbdf6d0f61e6dcf57f96c635d4ea7ef85a8d33f6be520198283f125c43",
+      "textSha256": "76cc1a3822e1b80ff06a29ddb1e9b56df80bf73fe372608e8da0cd5f88f64940"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+      "url": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+      "retrievedAt": "2026-12-30T15:11:45Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "c5bfb9c9faeb9d718021b3da8ab79eda000cef76f3c2f719977e78959466959e",
+      "textSha256": "22efc76a6accdad177bbe71316830401836e5003e3b5be288efc3e8d8e63c224"
+    }
+  ],
+  "H09-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://docs.python.org/3.12/library/logging.html",
+      "url": "https://docs.python.org/3.12/library/logging.html",
+      "retrievedAt": "2026-12-30T15:12:22Z",
+      "contentType": "text/html",
+      "rawSha256": "4d81a30051f5506a0710896ee4e8e0d5e5b0bba1d1e290909306f1ad663ded78",
+      "textSha256": "824fc63fbb211149a74027cd26c7e75bca0d5c12019c28c5c77a33bb087ca54e"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://docs.python.org/3.11/library/logging.html",
+      "url": "https://docs.python.org/3.11/library/logging.html",
+      "retrievedAt": "2026-12-30T15:12:24Z",
+      "contentType": "text/html",
+      "rawSha256": "7668a43a7341e67f0e48f01d507996541503d26735ad17aa6aeb4141d17cef30",
+      "textSha256": "297a3cfdbf07cb51382079c7b1d42fd495dc57f6f4711eb8e8896931c2bfb846"
+    }
+  ],
+  "H09-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://docs.python.org/3.12/library/logging.html",
+      "url": "https://docs.python.org/3.12/library/logging.html",
+      "retrievedAt": "2026-12-30T15:12:31Z",
+      "contentType": "text/html",
+      "rawSha256": "4d81a30051f5506a0710896ee4e8e0d5e5b0bba1d1e290909306f1ad663ded78",
+      "textSha256": "824fc63fbb211149a74027cd26c7e75bca0d5c12019c28c5c77a33bb087ca54e"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://docs.python.org/3.11/library/logging.html",
+      "url": "https://docs.python.org/3.11/library/logging.html",
+      "retrievedAt": "2026-12-30T15:12:35Z",
+      "contentType": "text/html",
+      "rawSha256": "7668a43a7341e67f0e48f01d507996541503d26735ad17aa6aeb4141d17cef30",
+      "textSha256": "297a3cfdbf07cb51382079c7b1d42fd495dc57f6f4711eb8e8896931c2bfb846"
+    }
+  ],
+  "H10-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://www.postgresql.org/docs/14/sql-createtable.html",
+      "url": "https://www.postgresql.org/docs/14/sql-createtable.html",
+      "retrievedAt": "2026-12-30T15:12:43Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "8c4d95d8a70bd0583ca06acd5c0d1199af5942d5f15aeb8b3fceaec67662d717",
+      "textSha256": "8ca527bd7f71ec47b985d58f58637b6266ba3193faecb08a2782f02496795017"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://www.postgresql.org/docs/15/release-15.html",
+      "url": "https://www.postgresql.org/docs/15/release-15.html",
+      "retrievedAt": "2026-12-30T15:12:46Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "1e9fb89f27b514048fc9f846b525a034126e4626f4198a377dbbe711db1a41e9",
+      "textSha256": "b1b9aa324ab45e4b7ee16627c551cdb6c65c51961ad64cd90f6a35e2252004a3"
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://www.postgresql.org/docs/15/sql-createtable.html",
+      "url": "https://www.postgresql.org/docs/15/sql-createtable.html",
+      "retrievedAt": "2026-12-30T15:12:48Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "66c77962ac49715fde3af6e07160da14040c2cb3c5fd5ab6a0f25bd35ad0db62",
+      "textSha256": "edec9722c59cdd4ad883de5b932117cab08ca9dfdd86128929af6dd298d5bf78"
+    }
+  ],
+  "H10-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://www.postgresql.org/docs/14/ddl-constraints.html",
+      "url": "https://www.postgresql.org/docs/14/ddl-constraints.html",
+      "retrievedAt": "2026-12-30T15:12:42Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "e9c3613e3537c7bc3712bd0b1b002b0d5b30101f8e4f7162aa64a872e45ebade",
+      "textSha256": "2d1a7e5f29ee02650ba0f01fb2141990daa028257df7ff4066b7daf957da4283"
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://www.postgresql.org/docs/15/release-15.html",
+      "url": "https://www.postgresql.org/docs/15/release-15.html",
+      "retrievedAt": "2026-12-30T15:12:45Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "1e9fb89f27b514048fc9f846b525a034126e4626f4198a377dbbe711db1a41e9",
+      "textSha256": "b1b9aa324ab45e4b7ee16627c551cdb6c65c51961ad64cd90f6a35e2252004a3"
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://www.postgresql.org/docs/15/ddl-constraints.html",
+      "url": "https://www.postgresql.org/docs/15/ddl-constraints.html",
+      "retrievedAt": "2026-12-30T15:12:48Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "76785a0778dc1c2af3e41bb919524646b02d8199989e6c0054a66b3edafd5362",
+      "textSha256": "62435515ff902a85280b7de53e7a0e2d9a3ebdd202019be62038e7332eb3391d"
+    }
+  ]
+}

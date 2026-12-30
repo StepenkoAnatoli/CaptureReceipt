@@ -1,0 +1,232 @@
+{
+  "H01-A": [],
+  "H01-B": [
+    {
+      "version": 1,
+      "url": "https://pandas.pydata.org/pandas-docs/version/2.2/whatsnew/v2.2.0.html",
+      "retrievedAt": "2026-12-30T15:09:25Z",
+      "capture": "s01.txt",
+      "bytes": 53595,
+      "sha256": "1cb5c72c7c692b7ff7071aaf8c6474e90c8ca842a1cb0058a11f521a97600bed"
+    },
+    {
+      "version": 1,
+      "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+      "retrievedAt": "2026-12-30T15:09:28Z",
+      "capture": "s02.txt",
+      "bytes": 12789,
+      "sha256": "66a9f81dcdc563261c530a8fde4dae589973360dae3128876ad1f4dba7e78009"
+    },
+    {
+      "version": 1,
+      "url": "https://pandas.pydata.org/pandas-docs/version/3.0/whatsnew/v3.0.0.html",
+      "retrievedAt": "2026-12-30T15:09:31Z",
+      "capture": "s03.txt",
+      "bytes": 118149,
+      "sha256": "5ed3b97179593298a38df54d89520eb151205e0b9d8e2b4b8f62e3ea5fc115e9"
+    }
+  ],
+  "H02-A": [],
+  "H02-B": [
+    {
+      "version": 1,
+      "url": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/",
+      "retrievedAt": "2026-12-30T15:09:34Z",
+      "capture": "s01.txt",
+      "bytes": 10817,
+      "sha256": "2286f26d9fa40e3ea6ba3e53f0e6ff44889ff56637d71f4c1d508fabd290f88b"
+    },
+    {
+      "version": 1,
+      "url": "https://doc.rust-lang.org/cargo/reference/manifest.html",
+      "retrievedAt": "2026-12-30T15:09:38Z",
+      "capture": "s02.txt",
+      "bytes": 21487,
+      "sha256": "09204867dda6aa80d60106afed51ff58d52786c2cc994b049b855308f20b6b71"
+    },
+    {
+      "version": 1,
+      "url": "https://doc.rust-lang.org/stable/cargo/commands/cargo-fix.html",
+      "retrievedAt": "2026-12-30T15:09:42Z",
+      "capture": "s03.txt",
+      "bytes": 15040,
+      "sha256": "7ec8b0cd3233a78a3685bc72e6aebabc7e094fb0fc9e6f844b4951f9b93f9b91"
+    }
+  ],
+  "H03-A": [],
+  "H03-B": [
+    {
+      "version": 1,
+      "url": "https://spec.openapis.org/oas/v3.0.3.html",
+      "retrievedAt": "2026-12-30T15:10:13Z",
+      "capture": "s01.txt",
+      "bytes": 107554,
+      "sha256": "4854cff98b0475c80d162fb3e21b7bc0d88bdaa9a55206cdc17216462fa52b5d"
+    },
+    {
+      "version": 1,
+      "url": "https://spec.openapis.org/oas/v3.1.0.html",
+      "retrievedAt": "2026-12-30T15:10:15Z",
+      "capture": "s02.txt",
+      "bytes": 111948,
+      "sha256": "863e5881758e91276c18eee0f58d06bd72a6f2f54f535a536f724f30c93bd154"
+    },
+    {
+      "version": 1,
+      "url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+      "retrievedAt": "2026-12-30T15:10:18Z",
+      "capture": "s03.txt",
+      "bytes": 52350,
+      "sha256": "6dea4bdc547c86dd00a7a5a77b1dd91f92424efa6a1ab650d8eb7fb1653d06b5"
+    }
+  ],
+  "H04-A": [],
+  "H04-B": [
+    {
+      "version": 1,
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "retrievedAt": "2026-12-30T15:10:22Z",
+      "capture": "s01.txt",
+      "bytes": 452865,
+      "sha256": "5b89fc836456730a697d07b02ccce5433f2c44fb7c37e68486c0a3daaeeecffe"
+    }
+  ],
+  "H05-A": [],
+  "H05-B": [
+    {
+      "version": 1,
+      "url": "https://cmake.org/cmake/help/v3.27/policy/CMP0148.html",
+      "retrievedAt": "2026-12-30T15:10:39Z",
+      "capture": "s01.txt",
+      "bytes": 1425,
+      "sha256": "2e408419d886cc16df27c1f0482b31276c2de869966f480cc30ea552648b65e9"
+    },
+    {
+      "version": 1,
+      "url": "https://cmake.org/cmake/help/v3.26/module/FindPythonInterp.html",
+      "retrievedAt": "2026-12-30T15:10:41Z",
+      "capture": "s02.txt",
+      "bytes": 1788,
+      "sha256": "a7b1edd18ed0550ee98a0151d855b6effa31d150a6b926414cbb9aba0cf0c006"
+    },
+    {
+      "version": 1,
+      "url": "https://cmake.org/cmake/help/v3.27/module/FindPythonInterp.html",
+      "retrievedAt": "2026-12-30T15:10:53Z",
+      "capture": "s04.txt",
+      "bytes": 1881,
+      "sha256": "6fb07649d7ca17716a6e08caf0bd2175c32ec1a36d0b0674cbded02252253d45"
+    }
+  ],
+  "H06-A": [],
+  "H06-B": [
+    {
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/git/git/v2.28.0/Documentation/RelNotes/2.28.0.txt",
+      "retrievedAt": "2026-12-30T15:11:19Z",
+      "capture": "s01.txt",
+      "bytes": 9709,
+      "sha256": "4686ae17e7ce8698d1f2574c0bdabec7240399d5e96de5d47c433c72061a4537"
+    },
+    {
+      "version": 1,
+      "url": "https://git-scm.com/docs/git-init",
+      "retrievedAt": "2026-12-30T15:11:21Z",
+      "capture": "s02.txt",
+      "bytes": 11326,
+      "sha256": "f7c931d97c31c62f5864d8a2c7ca1ccdd1ea80e22f51a6f74a41fcf2d84ced32"
+    },
+    {
+      "version": 1,
+      "url": "https://git-scm.com/docs/git-init/2.28.0",
+      "retrievedAt": "2026-12-30T15:11:31Z",
+      "capture": "s03.txt",
+      "bytes": 7805,
+      "sha256": "986900649913f63a7d4c7e488e0be5ba971008647edf44a9a0e10315584eaf7c"
+    }
+  ],
+  "H07-A": [],
+  "H07-B": [
+    {
+      "version": 1,
+      "url": "https://docs.docker.com/compose/how-tos/startup-order/",
+      "retrievedAt": "2026-12-30T15:11:36Z",
+      "capture": "s01.txt",
+      "bytes": 4517,
+      "sha256": "9e4b62978e71274f9000917392f653b77f26b309e885513a646d16d6c79a710c"
+    },
+    {
+      "version": 1,
+      "url": "https://compose-spec.github.io/compose-spec/workload_spec.html",
+      "retrievedAt": "2026-12-30T15:11:38Z",
+      "capture": "s02.txt",
+      "bytes": 15156,
+      "sha256": "2888a6a5ac56e5415ecbef6ae6359163f184f650cea928ce383d619941224bf8"
+    }
+  ],
+  "H08-A": [],
+  "H08-B": [
+    {
+      "version": 1,
+      "url": "https://nodejs.org/download/release/v20.11.0/docs/api/esm.html",
+      "retrievedAt": "2026-12-30T15:11:42Z",
+      "capture": "s01.txt",
+      "bytes": 38086,
+      "sha256": "76cc1a3822e1b80ff06a29ddb1e9b56df80bf73fe372608e8da0cd5f88f64940"
+    },
+    {
+      "version": 1,
+      "url": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+      "retrievedAt": "2026-12-30T15:11:45Z",
+      "capture": "s02.txt",
+      "bytes": 35308,
+      "sha256": "22efc76a6accdad177bbe71316830401836e5003e3b5be288efc3e8d8e63c224"
+    }
+  ],
+  "H09-A": [],
+  "H09-B": [
+    {
+      "version": 1,
+      "url": "https://docs.python.org/3.12/library/logging.html",
+      "retrievedAt": "2026-12-30T15:12:31Z",
+      "capture": "s01.txt",
+      "bytes": 57528,
+      "sha256": "824fc63fbb211149a74027cd26c7e75bca0d5c12019c28c5c77a33bb087ca54e"
+    },
+    {
+      "version": 1,
+      "url": "https://docs.python.org/3.11/library/logging.html",
+      "retrievedAt": "2026-12-30T15:12:35Z",
+      "capture": "s02.txt",
+      "bytes": 56860,
+      "sha256": "297a3cfdbf07cb51382079c7b1d42fd495dc57f6f4711eb8e8896931c2bfb846"
+    }
+  ],
+  "H10-A": [],
+  "H10-B": [
+    {
+      "version": 1,
+      "url": "https://www.postgresql.org/docs/14/ddl-constraints.html",
+      "retrievedAt": "2026-12-30T15:12:42Z",
+      "capture": "s01.txt",
+      "bytes": 19622,
+      "sha256": "2d1a7e5f29ee02650ba0f01fb2141990daa028257df7ff4066b7daf957da4283"
+    },
+    {
+      "version": 1,
+      "url": "https://www.postgresql.org/docs/15/release-15.html",
+      "retrievedAt": "2026-12-30T15:12:45Z",
+      "capture": "s02.txt",
+      "bytes": 41448,
+      "sha256": "b1b9aa324ab45e4b7ee16627c551cdb6c65c51961ad64cd90f6a35e2252004a3"
+    },
+    {
+      "version": 1,
+      "url": "https://www.postgresql.org/docs/15/ddl-constraints.html",
+      "retrievedAt": "2026-12-30T15:12:48Z",
+      "capture": "s03.txt",
+      "bytes": 22131,
+      "sha256": "62435515ff902a85280b7de53e7a0e2d9a3ebdd202019be62038e7332eb3391d"
+    }
+  ]
+}

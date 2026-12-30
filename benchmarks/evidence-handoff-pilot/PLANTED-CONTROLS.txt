@@ -1,0 +1,22 @@
+✔ clean receipt verifies the original bytes, exact URL, timestamp, and quote (436.953818ms)
+✔ one-byte mutation is refused even when length is unchanged (366.190617ms)
+✔ deleted capture is refused (321.944237ms)
+✔ renamed capture is refused, no silent discovery by name or hash (422.110581ms)
+✔ citation version mismatch is refused (even with matching content) (506.716004ms)
+✔ fabricated exact quote is refused (1202.981244ms)
+✔ external receipt digest detects metadata rewriting (332.101708ms)
+✔ record never overwrites an existing receipt (222.122634ms)
+✔ receipt and capture can be moved as a bundle and checked from another cwd (271.047338ms)
+✔ malformed, missing fields and directory traversal receipts fail (799.765227ms)
+✔ capture resolving outside receipt directory fails (symlink escape) (520.309748ms)
+✔ reject missing and duplicate options, invalid URL and impossible date (897.055366ms)
+✔ empty and oversized captures fail before receipt creation (348.473449ms)
+✔ binary capture hashes successfully; quote requires valid UTF-8 (834.642239ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7962.213717

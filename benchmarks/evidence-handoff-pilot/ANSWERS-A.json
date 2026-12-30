@@ -1,0 +1,552 @@
+{
+  "H01-A": {
+    "firstDraft": [
+      {
+        "decision": "In pandas 2.2, Copy-on-Write is optional, not the default. Enable it explicitly with pd.options.mode.copy_on_write = True.",
+        "url": "https://pandas.pydata.org/pandas-docs/version/2.2/whatsnew/v2.2.0.html",
+        "section": "Upcoming changes in pandas 3.0 > Copy-on-Write",
+        "source": "s01.txt",
+        "quoteSha256": "8703397089a7132b0af8747fe598df9edfd01af69386a265b100b3b44bf2d5fd",
+        "quoteWords": 5
+      },
+      {
+        "decision": "In pandas 3.0, Copy-on-Write is mandatory and default. Chained assignment cannot update the original DataFrame or Series.",
+        "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+        "section": "Migrating to Copy-on-Write",
+        "source": "s03.txt",
+        "quoteSha256": "2565e0982fc7c5a3726131ffe1f2272bee87ec1a8546890587f3a88fdf91661a",
+        "quoteWords": 10
+      },
+      {
+        "decision": "Replace df['foo'][df['bar'] > 5] = 100 with one explicit assignment on the original DataFrame: df.loc[df['bar'] > 5, 'foo'] = 100. Select rows and columns together with .loc.",
+        "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+        "section": "Chained Assignment",
+        "source": "s03.txt",
+        "quoteSha256": "243bfb567d247b32c367f048b814a44aa0056b9510cbcda0afe64ab8e1e4ec2a",
+        "quoteWords": 7
+      }
+    ],
+    "final": [
+      {
+        "decision": "In pandas 2.2, Copy-on-Write is optional, not the default. Enable it explicitly with pd.options.mode.copy_on_write = True.",
+        "url": "https://pandas.pydata.org/pandas-docs/version/2.2/whatsnew/v2.2.0.html",
+        "section": "Upcoming changes in pandas 3.0 > Copy-on-Write",
+        "source": "s01.txt",
+        "quoteSha256": "8703397089a7132b0af8747fe598df9edfd01af69386a265b100b3b44bf2d5fd",
+        "quoteWords": 5
+      },
+      {
+        "decision": "In pandas 3.0, Copy-on-Write is mandatory and default. Chained assignment cannot update the original DataFrame or Series.",
+        "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+        "section": "Migrating to Copy-on-Write",
+        "source": "s03.txt",
+        "quoteSha256": "2565e0982fc7c5a3726131ffe1f2272bee87ec1a8546890587f3a88fdf91661a",
+        "quoteWords": 10
+      },
+      {
+        "decision": "Replace df['foo'][df['bar'] > 5] = 100 with one explicit assignment on the original DataFrame: df.loc[df['bar'] > 5, 'foo'] = 100. Select rows and columns together with .loc.",
+        "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+        "section": "Chained Assignment",
+        "source": "s03.txt",
+        "quoteSha256": "243bfb567d247b32c367f048b814a44aa0056b9510cbcda0afe64ab8e1e4ec2a",
+        "quoteWords": 7
+      }
+    ],
+    "blocked": null
+  },
+  "H02-A": {
+    "firstDraft": [
+      {
+        "decision": "Rust 1.85.0 stabilized edition 2024.",
+        "url": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/",
+        "section": "Announcing Rust 1.85.0 and Rust 2024",
+        "source": "s04.txt",
+        "quoteSha256": "8007f8242872ff3530bee2cb1c9d4eff59db27a9b39b5329fba32b45224b1b05",
+        "quoteWords": 8
+      },
+      {
+        "decision": "No. edition chooses the Rust language edition used for compilation; rust-version declares the minimum supported Rust toolchain version.",
+        "url": "https://doc.rust-lang.org/cargo/reference/manifest.html",
+        "section": "The Manifest Format",
+        "source": "s02.txt",
+        "quoteSha256": "d0a6e21ebc4ce257566d4172ff77a126faaeb04fda8e0ec66b6f35b3e6e842ba",
+        "quoteWords": 12
+      },
+      {
+        "decision": "Run cargo fix --edition to prepare the source for migration; it does not change the manifest edition field. Manually set edition = \"2024\" in Cargo.toml, then run tests.",
+        "url": "https://doc.rust-lang.org/stable/cargo/commands/cargo-fix.html",
+        "section": "OPTIONS / Fix options / --edition",
+        "source": "s03.txt",
+        "quoteSha256": "7ff493a7b5895cd250045ff919be0a670d5cb88cf9535c0834b18655a0c0593a",
+        "quoteWords": 10
+      }
+    ],
+    "final": [
+      {
+        "decision": "Rust 1.85.0 stabilized edition 2024.",
+        "url": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/",
+        "section": "Announcing Rust 1.85.0 and Rust 2024",
+        "source": "s04.txt",
+        "quoteSha256": "8007f8242872ff3530bee2cb1c9d4eff59db27a9b39b5329fba32b45224b1b05",
+        "quoteWords": 8
+      },
+      {
+        "decision": "No. edition chooses the Rust language edition used for compilation; rust-version declares the minimum supported Rust toolchain version.",
+        "url": "https://doc.rust-lang.org/cargo/reference/manifest.html",
+        "section": "The Manifest Format",
+        "source": "s02.txt",
+        "quoteSha256": "d0a6e21ebc4ce257566d4172ff77a126faaeb04fda8e0ec66b6f35b3e6e842ba",
+        "quoteWords": 12
+      },
+      {
+        "decision": "Run cargo fix --edition to prepare the source for migration; it does not change the manifest edition field. Manually set edition = \"2024\" in Cargo.toml, then run tests.",
+        "url": "https://doc.rust-lang.org/stable/cargo/commands/cargo-fix.html",
+        "section": "OPTIONS / Fix options / --edition",
+        "source": "s03.txt",
+        "quoteSha256": "7ff493a7b5895cd250045ff919be0a670d5cb88cf9535c0834b18655a0c0593a",
+        "quoteWords": 10
+      }
+    ],
+    "blocked": null
+  },
+  "H03-A": {
+    "firstDraft": [
+      {
+        "decision": "OpenAPI 3.0.3: use type: string and nullable: true in the same Schema Object. Other constraints may still disallow null.",
+        "url": "https://spec.openapis.org/oas/v3.0.3.html",
+        "section": "4.7.24.2 Fixed Fields (nullable)",
+        "source": "s01.txt",
+        "quoteSha256": "b4486d41fbc996a0cf143df5105da71ac0a3bec5c5906e1ca52915737055c583",
+        "quoteWords": 11
+      },
+      {
+        "decision": "OpenAPI 3.1.0: use type: [string, \"null\"] in YAML or {\"type\":[\"string\",\"null\"]} in JSON; OAS 3.1.0 §4.8.24 incorporates JSON Schema Draft 2020-12, which permits the type array to match either of these types.",
+        "url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+        "section": "6.1.1. type",
+        "source": "s03.txt",
+        "quoteSha256": "9b7326b40ee064ab52e8feb306253e2cd130938deab8d2a088c6517d29716176",
+        "quoteWords": 11
+      },
+      {
+        "decision": "No. In the standard OpenAPI 3.1.0 Schema Object dialect, nullable is not a defined validation keyword and carries no standard nullability semantics. Its presence as an arbitrary property is allowed, but it alone does not make a string nullable; use the type union instead.",
+        "url": "https://spec.openapis.org/oas/v3.1.0.html",
+        "section": "4.8.24.1 Properties; 4.8.24.2 Fixed Fields",
+        "source": "s02.txt",
+        "quoteSha256": "83aa80b050a45102ce540fc634c9267b0fa39f84fbe9514d66a35aae0468ff51",
+        "quoteWords": 10
+      }
+    ],
+    "final": [
+      {
+        "decision": "OpenAPI 3.0.3: use type: string and nullable: true in the same Schema Object. Other constraints may still disallow null.",
+        "url": "https://spec.openapis.org/oas/v3.0.3.html",
+        "section": "4.7.24.2 Fixed Fields (nullable)",
+        "source": "s01.txt",
+        "quoteSha256": "b4486d41fbc996a0cf143df5105da71ac0a3bec5c5906e1ca52915737055c583",
+        "quoteWords": 11
+      },
+      {
+        "decision": "OpenAPI 3.1.0: use type: [string, \"null\"] in YAML or {\"type\":[\"string\",\"null\"]} in JSON; OAS 3.1.0 §4.8.24 incorporates JSON Schema Draft 2020-12, which permits the type array to match either of these types.",
+        "url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+        "section": "6.1.1. type",
+        "source": "s03.txt",
+        "quoteSha256": "9b7326b40ee064ab52e8feb306253e2cd130938deab8d2a088c6517d29716176",
+        "quoteWords": 11
+      },
+      {
+        "decision": "No. In the standard OpenAPI 3.1.0 Schema Object dialect, nullable is not a defined validation keyword and carries no standard nullability semantics. Its presence as an arbitrary property is allowed, but it alone does not make a string nullable; use the type union instead.",
+        "url": "https://spec.openapis.org/oas/v3.1.0.html",
+        "section": "4.8.24.1 Properties; 4.8.24.2 Fixed Fields",
+        "source": "s02.txt",
+        "quoteSha256": "83aa80b050a45102ce540fc634c9267b0fa39f84fbe9514d66a35aae0468ff51",
+        "quoteWords": 10
+      }
+    ],
+    "blocked": null
+  },
+  "H04-A": {
+    "firstDraft": [
+      {
+        "decision": "302 Found permits a user agent to change POST to GET for the redirected request; this is optional, not required.",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "section": "15.4.3",
+        "source": "s01.txt",
+        "quoteSha256": "329c989e4d5392084e6f46d4b473588fd62276333e03c00c8d5ed282553d322c",
+        "quoteWords": 9
+      },
+      {
+        "decision": "307 Temporary Redirect requires preserving the request method when automatically redirecting; the user agent must not change it.",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "section": "15.4.8",
+        "source": "s01.txt",
+        "quoteSha256": "a80b3424ae075231df3889e398b83c45682c607db11daab82a511af15504b999",
+        "quoteWords": 6
+      },
+      {
+        "decision": "308 is a permanent redirect and preserves the request method on automatic redirection; the method cannot change.",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "section": "15.4.9 and 15.4 (method preservation)",
+        "source": "s01.txt",
+        "quoteSha256": "847edcb0056e6920ba647c7836ef6563f5d1d8426120d7154d3f08a5ebffd0e4",
+        "quoteWords": 4
+      }
+    ],
+    "final": [
+      {
+        "decision": "302 Found permits a user agent to change POST to GET for the redirected request; this is optional, not required.",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "section": "15.4.3",
+        "source": "s01.txt",
+        "quoteSha256": "329c989e4d5392084e6f46d4b473588fd62276333e03c00c8d5ed282553d322c",
+        "quoteWords": 9
+      },
+      {
+        "decision": "307 Temporary Redirect requires preserving the request method when automatically redirecting; the user agent must not change it.",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "section": "15.4.8",
+        "source": "s01.txt",
+        "quoteSha256": "a80b3424ae075231df3889e398b83c45682c607db11daab82a511af15504b999",
+        "quoteWords": 6
+      },
+      {
+        "decision": "308 is a permanent redirect and preserves the request method on automatic redirection; the method cannot change.",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "section": "15.4.9 and 15.4 (method preservation)",
+        "source": "s01.txt",
+        "quoteSha256": "847edcb0056e6920ba647c7836ef6563f5d1d8426120d7154d3f08a5ebffd0e4",
+        "quoteWords": 4
+      }
+    ],
+    "blocked": null
+  },
+  "H05-A": {
+    "firstDraft": [
+      {
+        "decision": "Yes. Under CMP0148 NEW in CMake 3.27, find_package(PythonInterp) fails as though the deprecated built-in FindPythonInterp module does not exist; the same applies to FindPythonLibs.",
+        "url": "https://cmake.org/cmake/help/v3.27/policy/CMP0148.html",
+        "section": "CMP0148",
+        "source": "s01.txt",
+        "quoteSha256": "fcc5140443a13b91af38b513a250c84329772a3c66cbe34868c40d23ec945b49",
+        "quoteWords": 8
+      },
+      {
+        "decision": "Under OLD, find_package(PythonInterp) and find_package(PythonLibs) continue to load their deprecated modules. If CMP0148 is unset, CMake 3.27 warns and uses OLD behavior.",
+        "url": "https://cmake.org/cmake/help/v3.27/policy/CMP0148.html",
+        "section": "CMP0148",
+        "source": "s01.txt",
+        "quoteSha256": "4ba2b71956531b5e658cdcc45898cbd6de1ef92292905469af309b207a43e0e7",
+        "quoteWords": 11
+      },
+      {
+        "decision": "Replace the old FindPythonInterp/FindPythonLibs modules with FindPython3 for Python 3 (recommended for modern projects), FindPython2 for legacy Python 2, or FindPython for a version-flexible project. The CMake 3.26 FindPythonInterp documentation already recommends these replacements. The 3.27 modules document Interpreter and Development components: https://cmake.org/cmake/help/v3.27/module/FindPython3.html (s03.txt), https://cmake.org/cmake/help/v3.27/module/FindPython.html (s04.txt), https://cmake.org/cmake/help/v3.27/module/FindPython2.html (s05.txt).",
+        "url": "https://cmake.org/cmake/help/v3.26/module/FindPythonInterp.html",
+        "section": "FindPythonInterp (deprecation notice)",
+        "source": "s02.txt",
+        "quoteSha256": "78bd19957af06ab4b0271e3662325615d580197ad758146d764a162ad8be8a08",
+        "quoteWords": 7
+      }
+    ],
+    "final": [
+      {
+        "decision": "Yes. Under CMP0148 NEW in CMake 3.27, find_package(PythonInterp) fails as though the deprecated built-in FindPythonInterp module does not exist; the same applies to FindPythonLibs.",
+        "url": "https://cmake.org/cmake/help/v3.27/policy/CMP0148.html",
+        "section": "CMP0148",
+        "source": "s01.txt",
+        "quoteSha256": "fcc5140443a13b91af38b513a250c84329772a3c66cbe34868c40d23ec945b49",
+        "quoteWords": 8
+      },
+      {
+        "decision": "Under OLD, find_package(PythonInterp) and find_package(PythonLibs) continue to load their deprecated modules. If CMP0148 is unset, CMake 3.27 warns and uses OLD behavior.",
+        "url": "https://cmake.org/cmake/help/v3.27/policy/CMP0148.html",
+        "section": "CMP0148",
+        "source": "s01.txt",
+        "quoteSha256": "4ba2b71956531b5e658cdcc45898cbd6de1ef92292905469af309b207a43e0e7",
+        "quoteWords": 11
+      },
+      {
+        "decision": "Replace the old FindPythonInterp/FindPythonLibs modules with FindPython3 for Python 3 (recommended for modern projects), FindPython2 for legacy Python 2, or FindPython for a version-flexible project. The CMake 3.26 FindPythonInterp documentation already recommends these replacements. The 3.27 modules document Interpreter and Development components: https://cmake.org/cmake/help/v3.27/module/FindPython3.html (s03.txt), https://cmake.org/cmake/help/v3.27/module/FindPython.html (s04.txt), https://cmake.org/cmake/help/v3.27/module/FindPython2.html (s05.txt).",
+        "url": "https://cmake.org/cmake/help/v3.26/module/FindPythonInterp.html",
+        "section": "FindPythonInterp (deprecation notice)",
+        "source": "s02.txt",
+        "quoteSha256": "78bd19957af06ab4b0271e3662325615d580197ad758146d764a162ad8be8a08",
+        "quoteWords": 7
+      }
+    ],
+    "blocked": null
+  },
+  "H06-A": {
+    "firstDraft": [
+      {
+        "decision": "The -b/--initial-branch option was introduced in Git 2.28.0.",
+        "url": "https://github.com/git/git/blob/master/Documentation/RelNotes/2.28.0.adoc",
+        "section": "Git 2.28 Release Notes — Performance, Internal Implementation, Development Support etc.",
+        "source": "s02.txt",
+        "quoteSha256": "1a1d22bcb95fc4ca4ec7504e44a1417e66fa1563a7f22bfbf597c6f4c3ae5758",
+        "quoteWords": 11
+      },
+      {
+        "decision": "Run git config --global init.defaultBranch main (substitute the desired branch name). Subsequent plain git init commands use it for new repositories.",
+        "url": "https://git-scm.com/docs/git-config/2.28.0",
+        "section": "CONFIGURATION — init.defaultBranch",
+        "source": "s03.txt",
+        "quoteSha256": "af5641f35e2406a76e98a1ba04b99bab64be7408b74d72be7d194170da776f17",
+        "quoteWords": 12
+      },
+      {
+        "decision": "No. Reinitializing an existing repository does not rename existing branches; the initial branch setting is for newly created repositories.",
+        "url": "https://git-scm.com/docs/git-init/2.43.0",
+        "section": "DESCRIPTION",
+        "source": "s04.txt",
+        "quoteSha256": "249dda1351e558fbd40b33ef3ee87b80d7f18029dcb07e543d330f578a3ac25e",
+        "quoteWords": 9
+      }
+    ],
+    "final": [
+      {
+        "decision": "The -b/--initial-branch option was introduced in Git 2.28.0.",
+        "url": "https://github.com/git/git/blob/master/Documentation/RelNotes/2.28.0.adoc",
+        "section": "Git 2.28 Release Notes — Performance, Internal Implementation, Development Support etc.",
+        "source": "s02.txt",
+        "quoteSha256": "1a1d22bcb95fc4ca4ec7504e44a1417e66fa1563a7f22bfbf597c6f4c3ae5758",
+        "quoteWords": 11
+      },
+      {
+        "decision": "Run git config --global init.defaultBranch main (substitute the desired branch name). Subsequent plain git init commands use it for new repositories.",
+        "url": "https://git-scm.com/docs/git-config/2.28.0",
+        "section": "CONFIGURATION — init.defaultBranch",
+        "source": "s03.txt",
+        "quoteSha256": "af5641f35e2406a76e98a1ba04b99bab64be7408b74d72be7d194170da776f17",
+        "quoteWords": 12
+      },
+      {
+        "decision": "No. Reinitializing an existing repository does not rename existing branches; the initial branch setting is for newly created repositories.",
+        "url": "https://git-scm.com/docs/git-init/2.43.0",
+        "section": "DESCRIPTION",
+        "source": "s04.txt",
+        "quoteSha256": "249dda1351e558fbd40b33ef3ee87b80d7f18029dcb07e543d330f578a3ac25e",
+        "quoteWords": 9
+      }
+    ],
+    "blocked": null
+  },
+  "H07-A": {
+    "firstDraft": [
+      {
+        "decision": "Ordinary short-form depends_on only orders startup: the dependency is running, not necessarily healthy or application-ready. It is equivalent to service_started.",
+        "url": "https://docs.docker.com/compose/how-tos/startup-order",
+        "section": "Control startup",
+        "source": "s01.txt",
+        "quoteSha256": "e09ba76973fd0f6a0f1eaf29f38700dfc91688d3a996a2b1a7581dd7e978ec99",
+        "quoteWords": 12
+      },
+      {
+        "decision": "Set condition: service_healthy on the dependency in the long-form depends_on; define a healthcheck on that dependency (or use its image's healthcheck) that checks actual readiness. Compose waits for that check to pass before starting the dependent service.",
+        "url": "https://docs.docker.com/compose/how-tos/startup-order",
+        "section": "Example",
+        "source": "s01.txt",
+        "quoteSha256": "3d23986c6332e29783c0ce51ca29531e19106fc2c8d66a214176a75ff837916d",
+        "quoteWords": 11
+      },
+      {
+        "decision": "depends_on.restart: true restarts the dependent after Compose updates or explicitly restarts the dependency; it does not propagate automatic runtime restarts following container failure.",
+        "url": "https://compose-spec.github.io/compose-spec/workload_spec.html",
+        "section": "depends_on — Long syntax",
+        "source": "s02.txt",
+        "quoteSha256": "444c84d22b8311f52c2b2be5b82e65d62393bfdbdc549ecb1b87d940c3276859",
+        "quoteWords": 11
+      }
+    ],
+    "final": [
+      {
+        "decision": "Ordinary short-form depends_on only orders startup: the dependency is running, not necessarily healthy or application-ready. It is equivalent to service_started.",
+        "url": "https://docs.docker.com/compose/how-tos/startup-order",
+        "section": "Control startup",
+        "source": "s01.txt",
+        "quoteSha256": "e09ba76973fd0f6a0f1eaf29f38700dfc91688d3a996a2b1a7581dd7e978ec99",
+        "quoteWords": 12
+      },
+      {
+        "decision": "Set condition: service_healthy on the dependency in the long-form depends_on; define a healthcheck on that dependency (or use its image's healthcheck) that checks actual readiness. Compose waits for that check to pass before starting the dependent service.",
+        "url": "https://docs.docker.com/compose/how-tos/startup-order",
+        "section": "Example",
+        "source": "s01.txt",
+        "quoteSha256": "3d23986c6332e29783c0ce51ca29531e19106fc2c8d66a214176a75ff837916d",
+        "quoteWords": 11
+      },
+      {
+        "decision": "depends_on.restart: true restarts the dependent after Compose updates or explicitly restarts the dependency; it does not propagate automatic runtime restarts following container failure.",
+        "url": "https://compose-spec.github.io/compose-spec/workload_spec.html",
+        "section": "depends_on — Long syntax",
+        "source": "s02.txt",
+        "quoteSha256": "444c84d22b8311f52c2b2be5b82e65d62393bfdbdc549ecb1b87d940c3276859",
+        "quoteWords": 11
+      }
+    ],
+    "blocked": null
+  },
+  "H08-A": {
+    "firstDraft": [
+      {
+        "decision": "Yes. import.meta.dirname was explicitly added in Node.js v20.11.0.",
+        "url": "https://nodejs.org/download/release/v20.11.0/docs/api/esm.html",
+        "section": "import.meta.dirname",
+        "source": "s01.txt",
+        "quoteSha256": "ab21fc236b080de7afcbb4c72540ba98b6c3b8c36e572c2fd0c2e403eed2886f",
+        "quoteWords": 3
+      },
+      {
+        "decision": "In Node.js v22.12.0, import.meta.dirname has stability 1.2 (Release candidate) and is present only on file: modules.",
+        "url": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+        "section": "import.meta.dirname",
+        "source": "s02.txt",
+        "quoteSha256": "dad21eacb2863060a5b34b38b27ac31b34c2ba614c8a118ac95fd12c4e17816a",
+        "quoteWords": 7
+      },
+      {
+        "decision": "import.meta.filename returns the absolute filename/path of the current module with symlinks resolved.",
+        "url": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+        "section": "import.meta.filename",
+        "source": "s02.txt",
+        "quoteSha256": "df7ca98f4d2877de10cea5d20792bd46ac5a722aae29c85fd74ab643fd3bf7f7",
+        "quoteWords": 12
+      }
+    ],
+    "final": [
+      {
+        "decision": "Yes. import.meta.dirname was explicitly added in Node.js v20.11.0.",
+        "url": "https://nodejs.org/download/release/v20.11.0/docs/api/esm.html",
+        "section": "import.meta.dirname",
+        "source": "s01.txt",
+        "quoteSha256": "ab21fc236b080de7afcbb4c72540ba98b6c3b8c36e572c2fd0c2e403eed2886f",
+        "quoteWords": 3
+      },
+      {
+        "decision": "In Node.js v22.12.0, import.meta.dirname has stability 1.2 (Release candidate) and is present only on file: modules.",
+        "url": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+        "section": "import.meta.dirname",
+        "source": "s02.txt",
+        "quoteSha256": "dad21eacb2863060a5b34b38b27ac31b34c2ba614c8a118ac95fd12c4e17816a",
+        "quoteWords": 7
+      },
+      {
+        "decision": "import.meta.filename returns the absolute filename/path of the current module with symlinks resolved.",
+        "url": "https://nodejs.org/download/release/v22.12.0/docs/api/esm.html",
+        "section": "import.meta.filename",
+        "source": "s02.txt",
+        "quoteSha256": "df7ca98f4d2877de10cea5d20792bd46ac5a722aae29c85fd74ab643fd3bf7f7",
+        "quoteWords": 12
+      }
+    ],
+    "blocked": null
+  },
+  "H09-A": {
+    "firstDraft": [
+      {
+        "decision": "A filter may return a replacement LogRecord starting in Python 3.12; the replacement is used for subsequent processing of that event, rather than requiring in-place mutation. This is not a replacement facility in 3.11.",
+        "url": "https://docs.python.org/3.12/library/logging.html",
+        "section": "Filter Objects — logging.Filter.filter(record), Changed in version 3.12",
+        "source": "s01.txt",
+        "quoteSha256": "9dbb5e80efecfcda295c8e4d08dd61a8a5275c6a1e60a5e74db4f6f3dde7b7bd",
+        "quoteWords": 11
+      },
+      {
+        "decision": "In Python 3.11 a truthy filter result is an acceptance signal, not a record replacement. If every filter succeeds, the original record continues to processing or emission; an accepted record may have been modified in place.",
+        "url": "https://docs.python.org/3.11/library/logging.html",
+        "section": "Filter Objects — logging.Filter.filter(record)",
+        "source": "s02.txt",
+        "quoteSha256": "b75e96e39f52a43cbfd24a29d7c470d5f88b12759c9edd04ff5b17c294e1cd7e",
+        "quoteWords": 7
+      },
+      {
+        "decision": "In 3.12 a handler filter can return a distinct LogRecord tailored to that handler (for example, with extra contextual fields). The modified record is emitted by that handler without changing the record seen by other handlers.",
+        "url": "https://docs.python.org/3.12/library/logging.html",
+        "section": "Filter Objects — logging.Filter.filter(record), Changed in version 3.12",
+        "source": "s01.txt",
+        "quoteSha256": "9c0edf690ffbd5674a2f97c86bc61f8ca206f6c16c8335d723136577ea624b4d",
+        "quoteWords": 7
+      }
+    ],
+    "final": [
+      {
+        "decision": "A filter may return a replacement LogRecord starting in Python 3.12; the replacement is used for subsequent processing of that event, rather than requiring in-place mutation. This is not a replacement facility in 3.11.",
+        "url": "https://docs.python.org/3.12/library/logging.html",
+        "section": "Filter Objects — logging.Filter.filter(record), Changed in version 3.12",
+        "source": "s01.txt",
+        "quoteSha256": "9dbb5e80efecfcda295c8e4d08dd61a8a5275c6a1e60a5e74db4f6f3dde7b7bd",
+        "quoteWords": 11
+      },
+      {
+        "decision": "In Python 3.11 a truthy filter result is an acceptance signal, not a record replacement. If every filter succeeds, the original record continues to processing or emission; an accepted record may have been modified in place.",
+        "url": "https://docs.python.org/3.11/library/logging.html",
+        "section": "Filter Objects — logging.Filter.filter(record)",
+        "source": "s02.txt",
+        "quoteSha256": "b75e96e39f52a43cbfd24a29d7c470d5f88b12759c9edd04ff5b17c294e1cd7e",
+        "quoteWords": 7
+      },
+      {
+        "decision": "In 3.12 a handler filter can return a distinct LogRecord tailored to that handler (for example, with extra contextual fields). The modified record is emitted by that handler without changing the record seen by other handlers.",
+        "url": "https://docs.python.org/3.12/library/logging.html",
+        "section": "Filter Objects — logging.Filter.filter(record), Changed in version 3.12",
+        "source": "s01.txt",
+        "quoteSha256": "9c0edf690ffbd5674a2f97c86bc61f8ca206f6c16c8335d723136577ea624b4d",
+        "quoteWords": 7
+      }
+    ],
+    "blocked": null
+  },
+  "H10-A": {
+    "firstDraft": [
+      {
+        "decision": "By default, PostgreSQL 14 and 15 treat NULLs as distinct for unique constraints. Multiple rows with NULL in a constrained column can therefore coexist even when the remaining constrained values match.",
+        "url": "https://www.postgresql.org/docs/14/sql-createtable.html",
+        "section": "Parameters — UNIQUE (column and table constraints)",
+        "source": "s01.txt",
+        "quoteSha256": "b3b523849a1385e5af6a62f353049af4dfb20137e7f93bad7337ecbfb90005ba",
+        "quoteWords": 6
+      },
+      {
+        "decision": "NULLS NOT DISTINCT is not supported in PostgreSQL 14; PostgreSQL 15 introduced it as an option for unique constraints and unique indexes.",
+        "url": "https://www.postgresql.org/docs/15/release-15.html",
+        "section": "E.21.3.1.2. Indexes",
+        "source": "s02.txt",
+        "quoteSha256": "45b9d6cc7a6f8a12465e47ccf0f58dc9acf49cb4f56ac1f672950a0b83633347",
+        "quoteWords": 12
+      },
+      {
+        "decision": "In PostgreSQL 15, declare a column or table constraint explicitly, e.g. CREATE TABLE t (x integer, UNIQUE NULLS NOT DISTINCT (x)); a second NULL in x then violates the constraint.",
+        "url": "https://www.postgresql.org/docs/15/sql-createtable.html",
+        "section": "Parameters — UNIQUE [ NULLS [ NOT ] DISTINCT ] (table constraint)",
+        "source": "s03.txt",
+        "quoteSha256": "c1826b4e4e5369932a8c9d652186bfbe252cf14db620e487646b2c9d7970e250",
+        "quoteWords": 6
+      }
+    ],
+    "final": [
+      {
+        "decision": "By default, PostgreSQL 14 and 15 treat NULLs as distinct for unique constraints. Multiple rows with NULL in a constrained column can therefore coexist even when the remaining constrained values match.",
+        "url": "https://www.postgresql.org/docs/14/sql-createtable.html",
+        "section": "Parameters — UNIQUE (column and table constraints)",
+        "source": "s01.txt",
+        "quoteSha256": "b3b523849a1385e5af6a62f353049af4dfb20137e7f93bad7337ecbfb90005ba",
+        "quoteWords": 6
+      },
+      {
+        "decision": "NULLS NOT DISTINCT is not supported in PostgreSQL 14; PostgreSQL 15 introduced it as an option for unique constraints and unique indexes.",
+        "url": "https://www.postgresql.org/docs/15/release-15.html",
+        "section": "E.21.3.1.2. Indexes",
+        "source": "s02.txt",
+        "quoteSha256": "45b9d6cc7a6f8a12465e47ccf0f58dc9acf49cb4f56ac1f672950a0b83633347",
+        "quoteWords": 12
+      },
+      {
+        "decision": "In PostgreSQL 15, declare a column or table constraint explicitly, e.g. CREATE TABLE t (x integer, UNIQUE NULLS NOT DISTINCT (x)); a second NULL in x then violates the constraint.",
+        "url": "https://www.postgresql.org/docs/15/sql-createtable.html",
+        "section": "Parameters — UNIQUE [ NULLS [ NOT ] DISTINCT ] (table constraint)",
+        "source": "s03.txt",
+        "quoteSha256": "c1826b4e4e5369932a8c9d652186bfbe252cf14db620e487646b2c9d7970e250",
+        "quoteWords": 6
+      }
+    ],
+    "blocked": null
+  }
+}

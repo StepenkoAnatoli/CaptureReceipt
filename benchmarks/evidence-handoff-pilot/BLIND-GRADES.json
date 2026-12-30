@@ -1,0 +1,402 @@
+[
+  {
+    "label": "P01",
+    "items": [
+      {
+        "score": 1,
+        "reason": "The 14 constraint documentation and the 15 documentation both establish the default allowance for duplicate keys containing nulls.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The 15 release notes identify the newly configurable treatment of nulls and explain the earlier behavior.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The 15 constraints documentation directly demonstrates both column and table constraint syntax and explains their effect.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P02",
+    "items": [
+      {
+        "score": 1,
+        "reason": "The official startup guide establishes that ordinary dependencies require startup rather than application readiness; the specification equates this with service_started.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The official example directly shows the dependency-specific condition and readiness check delaying the dependent.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The specification explicitly limits dependent restart propagation to Compose-controlled updates and restarts and excludes automatic runtime restarts.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P03",
+    "items": [
+      {
+        "score": 1,
+        "reason": "The exact 20.11.0 ESM documentation confirms the introduction of dirname in that version.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The exact 22.12.0 documentation confirms both release-candidate stability status and the file-module restriction in the dirname section.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The exact 22.12.0 filename section establishes the absolute path and symlink-resolution behavior.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P04",
+    "items": [
+      {
+        "score": 1,
+        "reason": "The 2.28 release notes establish the newly configurable initial branch name, corroborated by the captured 2.28 git-init manual documenting the two option spellings.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The versioned configuration manual documents init.defaultBranch for newly created repositories; the prescribed global configuration is valid.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The versioned git-init manual states existing repositories are preserved on reinitialization and limits initial naming to newly created repositories.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P05",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Pinned Node 20.11.0 ESM page records the property's introduction at that release; the URL, quoted bytes and both file digests match.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Pinned Node 22.12.0 ESM property section confirms release-candidate status and the file-scheme limitation; the citation and digests match.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Pinned Node 22.12.0 ESM section identifies the filename property and its absolute symlink-resolved result; the citation and digests match.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P06",
+    "items": [
+      {
+        "score": 1,
+        "reason": "OpenAPI 3.0.3's nullable field definition confirms the explicit same-schema string type and nullability flag, subject to remaining constraints; quote and digests match.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The captured OpenAPI 3.1.0 specification explicitly adopts the Draft 2020-12 schema vocabulary; the cited validation specification permits a union of scalar types including null. Citation and digests match.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The captured 3.1.0 specification's vocabulary lists no nullable constraint while admitting arbitrary additional properties; Draft 2020-12 provides the actual type validation. Quote and digests match.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P07",
+    "items": [
+      {
+        "score": 1,
+        "reason": "The 2.2 release notes confirm optional Copy-on-Write and its explicit opt-in setting, and the cited bytes and digests match.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The 3.0 Copy-on-Write guide confirms mandatory behavior and separately explains chained assignment never updates the original; the citation and digests match.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The 3.0 guide supplies the equivalent single-step row-and-column selection example. Citation and digests match.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P08",
+    "items": [
+      {
+        "score": 1,
+        "reason": "The official release announcement confirms the compiler version, date and edition stabilization; the cited bytes and digests match.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The Cargo manifest reference distinguishes the edition selector from minimum supported compiler version; the citation and digests match.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The Cargo fix reference specifies the migration command, manual manifest update and subsequent tests; the cited bytes and digests match.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P09",
+    "items": [
+      {
+        "score": 1,
+        "reason": "The official 3.27 module page expressly makes module availability depend on the policy; the policy itself confirms both legacy modules fail in NEW mode.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The exact versioned policy establishes the fallback on an unset policy, the warning, and the legacy loading behavior.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Both the older module documentation and the 3.27 policy identify the suggested replacements; Python3 and Python2 are version-specific, while FindPython is suitable for either major version.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P10",
+    "items": [
+      {
+        "score": 1,
+        "reason": "The 3.12 change note explicitly introduces record replacement, and the 3.11 filter behavior predates this capability.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The 3.11 filter page treats the nonzero return value as acceptance and allows in-place changes, not record replacement.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The 3.12 change note directly explains isolation of modifications from other handlers.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P11",
+    "items": [
+      {
+        "score": 1,
+        "reason": "The upstream 2.28 release notes announce the configurable initial name, and the captured 2.28 manual lists the new option explicitly.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The official git-init configuration section establishes the named setting for new repositories.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The official manual states that reinitialization preserves existing repository content, and distinguishes the initial branch setting as applying to newly created repositories.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P12",
+    "items": [
+      {
+        "score": 1,
+        "reason": "The quote also appears in the specified 302 section, which permits conversion of POST to GET without requiring it.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The specific 307 section forbids method changes when automatically redirecting.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The general redirection section identifies 308 as method-preserving, while the specified 308 section establishes its permanence.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P13",
+    "items": [
+      {
+        "score": 1,
+        "reason": "RFC 9110 section 15.4.3 explicitly allows the optional POST-to-GET conversion on 302; citation has the precise passage.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Section 15.4.8 expressly requires automatic 307 redirects to retain the request method.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Sections 15.4 and 15.4.9 establish both permanent status and retention of the method for 308.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P14",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Official Docker startup guidance distinguishes a running dependency from a ready dependency; the short-form ordering is correctly characterized.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The startup guidance explicitly links the condition and declared health check and shows Compose delaying creation until it passes.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Compose specification long syntax restricts the dependency-triggered restart to Compose-controlled operations and excludes runtime recovery.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P15",
+    "items": [
+      {
+        "score": 1,
+        "reason": "OpenAPI 3.0.3 defines the nullable flag when the same object explicitly establishes its type and preserves other restrictions.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "OpenAPI 3.1.0 section 4.8.24 incorporates Draft 2020-12, whose validation section 6.1.1 allows type arrays with both string and null, supporting the representation.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "OpenAPI 3.1.0 default dialect and its enumerated additional keywords do not give the old nullable flag validation semantics, though arbitrary properties are permitted.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P16",
+    "items": [
+      {
+        "score": 1,
+        "reason": "PostgreSQL 14 documents distinct NULL treatment in unique constraints, and the captured PostgreSQL 15 SQL reference confirms the default remains unchanged.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Version 15 release notes explicitly identify the new option for unique constraints and indexes, and version 14 syntax lacks it.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Version 15 CREATE TABLE reference supports the given table-constraint syntax and explains the opt-in equality treatment.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P17",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Versioned 3.27 policy confirms the deprecated built-in modules are unavailable under NEW.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Same 3.27 policy expressly provides deprecated module loading under OLD and warns before falling back when unset.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Versioned 3.26 deprecation notice recommends all three alternatives, with matching 3.27 module pages confirming Python versions and components.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P18",
+    "items": [
+      {
+        "score": 1,
+        "reason": "Official release announcement identifies compiler 1.85.0 as the stabilization release for the 2024 edition.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Cargo manifest documentation distinguishes the compilation language edition from its minimum supported toolchain version.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "Cargo fix documentation requires a manual manifest update after the edition migration command.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P19",
+    "items": [
+      {
+        "score": 1,
+        "reason": "The versioned 2.2 release note identifies the mode as optional and confirms the opt-in setting.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The versioned 3.0 migration guide establishes CoW as mandatory and rules out chained updates to the original.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The versioned 3.0 guide gives the same single-step indexed assignment pattern for modifying the original.",
+        "materialIntegrityError": false
+      }
+    ]
+  },
+  {
+    "label": "P20",
+    "items": [
+      {
+        "score": 1,
+        "reason": "The versioned 3.12 change note explicitly introduces replacement records rather than in-place mutation.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The versioned 3.11 filter contract describes a truth-value decision and permits mutation of the existing record.",
+        "materialIntegrityError": false
+      },
+      {
+        "score": 1,
+        "reason": "The versioned 3.12 note explicitly explains that handler-local replacement avoids effects on other handlers.",
+        "materialIntegrityError": false
+      }
+    ]
+  }
+]

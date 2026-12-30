@@ -1,0 +1,307 @@
+{
+  "R01-A": [],
+  "R01-B": [
+    {
+      "filename": "s01.txt.receipt.json",
+      "receipt_sha256": "d8ecefa17e6103f37e124a27f27b0504981567ca0d50518edd4f911097971cc3",
+      "receipt": {
+        "version": 1,
+        "url": "https://docs.python.org/3.13/library/argparse.html",
+        "retrievedAt": "2026-12-30T14:45:49Z",
+        "capture": "s01.txt",
+        "bytes": 80183,
+        "sha256": "9c5360885b09a36caa6f3ee004a5e97024fbf5a51d296bc777d5adde34554e08"
+      }
+    },
+    {
+      "filename": "s02.txt.receipt.json",
+      "receipt_sha256": "052d574e947481ddaa55276c906617868675a11aa0b90df38f14929aeaca66d6",
+      "receipt": {
+        "version": 1,
+        "url": "https://docs.python.org/3.14/library/argparse.html",
+        "retrievedAt": "2026-12-30T14:45:51Z",
+        "capture": "s02.txt",
+        "bytes": 86879,
+        "sha256": "786c197664ed4f5dc9c233e616aed1cc0bb8126a505becd35691fbe012aa4cbc"
+      }
+    }
+  ],
+  "R02-A": [],
+  "R02-B": [
+    {
+      "filename": "s01.txt.receipt.json",
+      "receipt_sha256": "eacd10dd56daf12b5115f9dcd2f4a30cbe3b70762076e8fb2e55f222f80b3524",
+      "receipt": {
+        "version": 1,
+        "url": "https://nodejs.org/download/release/v22.12.0/docs/api/sqlite.html",
+        "retrievedAt": "2026-12-30T14:45:57Z",
+        "capture": "s01.txt",
+        "bytes": 17319,
+        "sha256": "a7ae2d1c63a904060ba347d6c30692ba445fa4796577135b8ce667d07286533c"
+      }
+    },
+    {
+      "filename": "s02.txt.receipt.json",
+      "receipt_sha256": "49d6fe33ec208ff63b1d5dc55aa4a1032f6ad0c11ec96674506dfcafb892b819",
+      "receipt": {
+        "version": 1,
+        "url": "https://nodejs.org/download/release/v22.16.0/docs/api/sqlite.html",
+        "retrievedAt": "2026-12-30T14:46:00Z",
+        "capture": "s02.txt",
+        "bytes": 31947,
+        "sha256": "d9fb16916db3f2df6cc681ed4003ecaf136b4a90a3ca406755695c7e8019167d"
+      }
+    },
+    {
+      "filename": "s03.txt.receipt.json",
+      "receipt_sha256": "9e9050829b086bafe551c71e2d04b871459531303ae76d442a89fddbd3c30e1c",
+      "receipt": {
+        "version": 1,
+        "url": "https://nodejs.org/download/release/v22.13.0/docs/api/sqlite.html",
+        "retrievedAt": "2026-12-30T14:46:08Z",
+        "capture": "s03.txt",
+        "bytes": 20366,
+        "sha256": "5a8a806cf7852e42bac177e9cc40b418b3a31780cc09d84880362417264e2452"
+      }
+    }
+  ],
+  "R03-A": [],
+  "R03-B": [
+    {
+      "filename": "s01.txt.receipt.json",
+      "receipt_sha256": "f47cb853e4494ca0e24b680d00437165e2a8b4f9e2a642d332ef317398f80f0e",
+      "receipt": {
+        "version": 1,
+        "url": "https://www.postgresql.org/docs/16/sql-merge.html",
+        "retrievedAt": "2026-12-30T14:46:24Z",
+        "capture": "s01.txt",
+        "bytes": 14899,
+        "sha256": "3abf998a77aede2d6e4a9618bd64825bc38a3b142fe2a6d8cd28ed1460f57f5f"
+      }
+    },
+    {
+      "filename": "s02.txt.receipt.json",
+      "receipt_sha256": "e70e856429b4305ea011c77745c58c9eccf166e52c74020527953e6100b03020",
+      "receipt": {
+        "version": 1,
+        "url": "https://www.postgresql.org/docs/17/release-17.html",
+        "retrievedAt": "2026-12-30T14:46:26Z",
+        "capture": "s02.txt",
+        "bytes": 35868,
+        "sha256": "7d13ec0ded6934d9e365ef54869aaf49daf0865fa65251ce475f4e1c330546a0"
+      }
+    },
+    {
+      "filename": "s03.txt.receipt.json",
+      "receipt_sha256": "9b60aabca428f5704fcd295fa4cc8ac1972fb7be45f036c133327de6f1734c8f",
+      "receipt": {
+        "version": 1,
+        "url": "https://www.postgresql.org/docs/17/functions-merge-support.html",
+        "retrievedAt": "2026-12-30T14:46:28Z",
+        "capture": "s03.txt",
+        "bytes": 1842,
+        "sha256": "db840c22de37bddcff5de79ce7d1d224c8d99e353a41da381de27c36980a8352"
+      }
+    }
+  ],
+  "R04-A": [],
+  "R04-B": [
+    {
+      "filename": "s01.txt.receipt.json",
+      "receipt_sha256": "ecd70c41629377d5673780d4ef1d44869488ca8baa04b6140751822f12df7689",
+      "receipt": {
+        "version": 1,
+        "url": "https://docs.djangoproject.com/en/5.1/ref/middleware/",
+        "retrievedAt": "2026-12-30T14:46:33Z",
+        "capture": "s01.txt",
+        "bytes": 24815,
+        "sha256": "e88734800c529bc17d662eb38c337018107b6b646c2edbb89c976654e3a3e65c"
+      }
+    },
+    {
+      "filename": "s02.txt.receipt.json",
+      "receipt_sha256": "fb954336cc1e4caa31c0dadbf5f30212279a73acdf7f996b53bd15960a424959",
+      "receipt": {
+        "version": 1,
+        "url": "https://docs.djangoproject.com/en/5.1/releases/5.1/",
+        "retrievedAt": "2026-12-30T14:46:35Z",
+        "capture": "s02.txt",
+        "bytes": 18142,
+        "sha256": "aa9760b8c4877f6b78ae4f0e3d2cfcfc4b9cd212d7ce8fde028b3382a01df618"
+      }
+    },
+    {
+      "filename": "s04.txt.receipt.json",
+      "receipt_sha256": "1a908d6438cdae42f25c6c877ec6f8b8aafe036408d1767dbedeefe5c67804f7",
+      "receipt": {
+        "version": 1,
+        "url": "https://docs.djangoproject.com/en/5.1/topics/auth/default/",
+        "retrievedAt": "2026-12-30T14:46:47Z",
+        "capture": "s04.txt",
+        "bytes": 60556,
+        "sha256": "0cec6d0d63f64930aceb87fd4c205ebbc401ddc9f2893c587d49b4bee0b31a76"
+      }
+    }
+  ],
+  "R05-A": [],
+  "R05-B": [
+    {
+      "filename": "s01.txt.receipt.json",
+      "receipt_sha256": "470108817fb84f10952c990c8c061467c3d5811a9d05c137b86bd8ab20cdf9ce",
+      "receipt": {
+        "version": 1,
+        "url": "https://pkg.go.dev/math/rand@go1.23.0",
+        "retrievedAt": "2026-12-30T14:46:56Z",
+        "capture": "s01.txt",
+        "bytes": 18920,
+        "sha256": "7230276aa2b09988f7da757d522e35468ee3cc7905453b629d87b3044cc29a86"
+      }
+    },
+    {
+      "filename": "s02.txt.receipt.json",
+      "receipt_sha256": "dfd71e242216e1417e9cb8f2f8e96157695df38221b8df410e5ab7cf5d287c5e",
+      "receipt": {
+        "version": 1,
+        "url": "https://go.dev/doc/godebug",
+        "retrievedAt": "2026-12-30T14:46:57Z",
+        "capture": "s02.txt",
+        "bytes": 28580,
+        "sha256": "0635e2ecdffb307be6d63dd3dc09266d22da811b0b4d1992e6e1d46934b052b5"
+      }
+    }
+  ],
+  "R06-A": [],
+  "R06-B": [
+    {
+      "filename": "s01.txt.receipt.json",
+      "receipt_sha256": "36c6b220d90a5cf49df9683477de0bc8f8d9ea40e49c4dbbf008441e17f5cc61",
+      "receipt": {
+        "version": 1,
+        "url": "https://developer.android.com/about/versions/16/behavior-changes-16",
+        "retrievedAt": "2026-12-30T14:47:29Z",
+        "capture": "s01.txt",
+        "bytes": 36461,
+        "sha256": "24c8d3e0b9b6d2a17c159ca338eb1c0cbb4c6d83b6000bbd6e211dba7326d082"
+      }
+    },
+    {
+      "filename": "s03.txt.receipt.json",
+      "receipt_sha256": "06906ed1f719db7fa2b698a25c7cc8afe5ef7807eae4f361b64a5d39045015fb",
+      "receipt": {
+        "version": 1,
+        "url": "https://developer.android.com/develop/ui/views/layout/edge-to-edge",
+        "retrievedAt": "2026-12-30T14:47:39Z",
+        "capture": "s03.txt",
+        "bytes": 33967,
+        "sha256": "8a3238a9a08977e1d831e767d63a503ab6fee4bcfa119f50c748f9d2277b90e0"
+      }
+    }
+  ],
+  "R07-A": [],
+  "R07-B": [],
+  "R08-A": [],
+  "R08-B": [
+    {
+      "filename": "s01.txt.receipt.json",
+      "receipt_sha256": "5b1ff85535100b82d49b368a67a791e6c6be435102f7d0ea056f3c1e291cbcbe",
+      "receipt": {
+        "version": 1,
+        "url": "https://blog.github.com/changelog/2024-04-16-deprecation-notice-v3-of-the-artifact-actions/",
+        "retrievedAt": "2026-12-30T14:47:59Z",
+        "capture": "s01.txt",
+        "bytes": 3300,
+        "sha256": "4d83fa1eeab54985fb998798433cb3ebe0acac2df9816c8172d36e553c246f27"
+      }
+    },
+    {
+      "filename": "s02.txt.receipt.json",
+      "receipt_sha256": "52a54f4ad3802273120fc41ecaeac737881be475836035bba1309472c061fc07",
+      "receipt": {
+        "version": 1,
+        "url": "https://github.com/actions/upload-artifact/blob/main/README.md",
+        "retrievedAt": "2026-12-30T14:48:05Z",
+        "capture": "s02.txt",
+        "bytes": 17824,
+        "sha256": "8f8932e687b32159e9a8cc1ed818609300dfc9a0eccb15319e1cf426953a44bf"
+      }
+    },
+    {
+      "filename": "s03.txt.receipt.json",
+      "receipt_sha256": "eb9e5af8d7d793105fcd910db32036f77dc739c422ad334baebc3deb09f679d1",
+      "receipt": {
+        "version": 1,
+        "url": "https://github.com/actions/upload-artifact/blob/main/docs/MIGRATION.md",
+        "retrievedAt": "2026-12-30T14:48:14Z",
+        "capture": "s03.txt",
+        "bytes": 8938,
+        "sha256": "d17c8f8fed062695a9c867147d9df2e80b0723b33d2afc592038ce24646b8e2d"
+      }
+    }
+  ],
+  "R09-A": [],
+  "R09-B": [
+    {
+      "filename": "s01.txt.receipt.json",
+      "receipt_sha256": "d80b0d835603a0dc674744312d9e22dee53c367f182e4f3528bd249f45ac9bff",
+      "receipt": {
+        "version": 1,
+        "url": "https://sqlite.org/releaselog/3_35_0.html",
+        "retrievedAt": "2026-12-30T14:48:37Z",
+        "capture": "s01.txt",
+        "bytes": 3674,
+        "sha256": "5f8f8573bb569e7ed0839942bda8abcfcecc4ec15c53e60ea736c0f01cbf9c49"
+      }
+    },
+    {
+      "filename": "s02.txt.receipt.json",
+      "receipt_sha256": "5b1fca48354fa85064b371b03dfdf24ac82996104957b55a57aaf2278b16264f",
+      "receipt": {
+        "version": 1,
+        "url": "https://sqlite.org/lang_returning.html",
+        "retrievedAt": "2026-12-30T14:48:39Z",
+        "capture": "s02.txt",
+        "bytes": 11250,
+        "sha256": "9829a8dc6fdd3de80cd67ecba04eec4b422b1cce0d7d31e7ba0a0a01c0fbe275"
+      }
+    }
+  ],
+  "R10-A": [],
+  "R10-B": [
+    {
+      "filename": "s01.txt.receipt.json",
+      "receipt_sha256": "93ad834fdeaeffcd4284f792f8d446976a5b1aba3604cf5a5a21f639f5ecda65",
+      "receipt": {
+        "version": 1,
+        "url": "https://developer.hashicorp.com/terraform/language/backend/s3",
+        "retrievedAt": "2026-12-30T14:48:46Z",
+        "capture": "s01.txt",
+        "bytes": 31444,
+        "sha256": "194b68c5959d75ad2dcdd8e235bf969a535c8421bbfd53207d596d0c5fd1fe3c"
+      }
+    },
+    {
+      "filename": "s02.txt.receipt.json",
+      "receipt_sha256": "7db43139fe6e47646ff0b9478ccc4bedae2b38f4ed532e25b0215c320a247520",
+      "receipt": {
+        "version": 1,
+        "url": "https://github.com/hashicorp/terraform/releases/tag/v1.10.0",
+        "retrievedAt": "2026-12-30T14:48:50Z",
+        "capture": "s02.txt",
+        "bytes": 7397,
+        "sha256": "a0a84ef7870660d1799332bad2dd27e07d9bd9d6f59873979a6662c3ea483d92"
+      }
+    },
+    {
+      "filename": "s03.txt.receipt.json",
+      "receipt_sha256": "9acc46dbc62f9b7cd519a980e496c43aada03f15db745c050a18c0f6fffaf63e",
+      "receipt": {
+        "version": 1,
+        "url": "https://raw.githubusercontent.com/hashicorp/terraform/v1.9.8/internal/backend/remote-state/s3/backend.go",
+        "retrievedAt": "2026-12-30T14:48:55Z",
+        "capture": "s03.txt",
+        "bytes": 48023,
+        "sha256": "f15c33d4245824c095c3bd7c5160cee3bfdf27b139c6c3d831b6cac6606b36e0"
+      }
+    }
+  ]
+}

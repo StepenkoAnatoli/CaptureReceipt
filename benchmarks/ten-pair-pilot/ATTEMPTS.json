@@ -1,0 +1,367 @@
+{
+  "R01-A": [
+    {
+      "attempt": 1,
+      "url": "https://docs.python.org/3.13/library/argparse.html",
+      "at": 1798641939.424225
+    },
+    {
+      "attempt": 2,
+      "url": "https://docs.python.org/3.14/library/argparse.html",
+      "at": 1798641941.9505394
+    }
+  ],
+  "R01-B": [
+    {
+      "attempt": 1,
+      "url": "https://docs.python.org/3.13/library/argparse.html",
+      "at": 1798641947.679703
+    },
+    {
+      "attempt": 2,
+      "url": "https://docs.python.org/3.14/library/argparse.html",
+      "at": 1798641949.5911083
+    }
+  ],
+  "R02-A": [
+    {
+      "attempt": 1,
+      "url": "https://nodejs.org/download/release/v22.12.0/docs/api/sqlite.html",
+      "at": 1798641956.5115469
+    },
+    {
+      "attempt": 2,
+      "url": "https://nodejs.org/download/release/v22.16.0/docs/api/sqlite.html",
+      "at": 1798641969.6019788
+    },
+    {
+      "attempt": 3,
+      "url": "https://nodejs.org/download/release/v22.13.0/docs/api/sqlite.html",
+      "at": 1798641971.229238
+    }
+  ],
+  "R02-B": [
+    {
+      "attempt": 1,
+      "url": "https://nodejs.org/download/release/v22.12.0/docs/api/sqlite.html",
+      "at": 1798641953.771306
+    },
+    {
+      "attempt": 2,
+      "url": "https://nodejs.org/download/release/v22.16.0/docs/api/sqlite.html",
+      "at": 1798641957.2775064
+    },
+    {
+      "attempt": 3,
+      "url": "https://nodejs.org/download/release/v22.13.0/docs/api/sqlite.html",
+      "at": 1798641966.01424
+    }
+  ],
+  "R03-A": [
+    {
+      "attempt": 1,
+      "url": "https://www.postgresql.org/docs/16/sql-merge.html",
+      "at": 1798641964.9494364
+    },
+    {
+      "attempt": 2,
+      "url": "https://www.postgresql.org/docs/17/sql-merge.html",
+      "at": 1798641967.2154248
+    },
+    {
+      "attempt": 3,
+      "url": "https://www.postgresql.org/docs/17/release-17.html",
+      "at": 1798641970.2206218
+    },
+    {
+      "attempt": 4,
+      "url": "https://www.postgresql.org/docs/17/functions-merge-support.html",
+      "at": 1798641978.5425227
+    }
+  ],
+  "R03-B": [
+    {
+      "attempt": 1,
+      "url": "https://www.postgresql.org/docs/16/sql-merge.html",
+      "at": 1798641981.9055152
+    },
+    {
+      "attempt": 2,
+      "url": "https://www.postgresql.org/docs/17/release-17.html",
+      "at": 1798641984.2891614
+    },
+    {
+      "attempt": 3,
+      "url": "https://www.postgresql.org/docs/17/functions-merge-support.html",
+      "at": 1798641986.5118349
+    }
+  ],
+  "R04-A": [
+    {
+      "attempt": 1,
+      "url": "https://docs.djangoproject.com/en/5.1/ref/middleware/",
+      "at": 1798642002.131551
+    },
+    {
+      "attempt": 2,
+      "url": "https://docs.djangoproject.com/en/5.0/ref/middleware/",
+      "at": 1798642004.1282754
+    },
+    {
+      "attempt": 3,
+      "url": "https://docs.djangoproject.com/en/5.1/releases/5.1/",
+      "at": 1798642006.8062794
+    }
+  ],
+  "R04-B": [
+    {
+      "attempt": 1,
+      "url": "https://docs.djangoproject.com/en/5.1/ref/middleware/",
+      "at": 1798641991.884391
+    },
+    {
+      "attempt": 2,
+      "url": "https://docs.djangoproject.com/en/5.1/releases/5.1/",
+      "at": 1798641994.0069396
+    },
+    {
+      "attempt": 3,
+      "url": "https://docs.djangoproject.com/en/5.0/ref/middleware/",
+      "at": 1798641995.9207947
+    },
+    {
+      "attempt": 4,
+      "url": "https://docs.djangoproject.com/en/5.1/topics/auth/default/",
+      "at": 1798642004.816126
+    }
+  ],
+  "R05-A": [
+    {
+      "attempt": 1,
+      "url": "https://pkg.go.dev/math/rand@go1.23.0",
+      "at": 1798642008.5648396
+    },
+    {
+      "attempt": 2,
+      "url": "https://go.dev/doc/godebug",
+      "at": 1798642013.36959
+    },
+    {
+      "attempt": 3,
+      "url": "https://go.dev/doc/go1.24",
+      "at": 1798642018.6167243
+    }
+  ],
+  "R05-B": [
+    {
+      "attempt": 1,
+      "url": "https://pkg.go.dev/math/rand@go1.23.0",
+      "at": 1798642014.761855
+    },
+    {
+      "attempt": 2,
+      "url": "https://go.dev/doc/godebug",
+      "at": 1798642016.2633257
+    }
+  ],
+  "R06-A": [
+    {
+      "attempt": 1,
+      "url": "https://developer.android.com/about/versions/16/behavior-changes-16?authuser=536",
+      "at": 1798642054.329026
+    },
+    {
+      "attempt": 2,
+      "url": "https://developer.android.com/about/versions/16/behavior-changes-16",
+      "at": 1798642059.3479068
+    },
+    {
+      "attempt": 3,
+      "url": "https://developer.android.com/develop/ui/views/layout/edge-to-edge",
+      "at": 1798642061.373653
+    },
+    {
+      "attempt": 4,
+      "url": "https://developer.android.com/about/versions/15/behavior-changes-15",
+      "at": 1798642063.5799267
+    }
+  ],
+  "R06-B": [
+    {
+      "attempt": 1,
+      "url": "https://developer.android.com/about/versions/16/behavior-changes-16",
+      "at": 1798642046.3550093
+    },
+    {
+      "attempt": 2,
+      "url": "https://developer.android.com/about/versions/15/behavior-changes-15",
+      "at": 1798642050.167308
+    },
+    {
+      "attempt": 3,
+      "url": "https://developer.android.com/develop/ui/views/layout/edge-to-edge",
+      "at": 1798642056.7520428
+    }
+  ],
+  "R07-A": [
+    {
+      "attempt": 1,
+      "url": "https://docs.aws.amazon.com/en_en/AmazonS3/latest/userguide/lifecycle-transition-general-considerations.html",
+      "at": 1798642056.5481713
+    },
+    {
+      "attempt": 2,
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/lifecycle-transition-general-considerations.html",
+      "at": 1798642061.55323
+    },
+    {
+      "attempt": 3,
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/lifecycle-configuration-examples.html",
+      "at": 1798642064.1088989
+    },
+    {
+      "attempt": 4,
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/API/API_PutBucketLifecycleConfiguration.html",
+      "at": 1798642072.596726
+    },
+    {
+      "attempt": 5,
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/intro-lifecycle-rules.html",
+      "at": 1798642076.9475071
+    },
+    {
+      "attempt": 6,
+      "url": "https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib.aws_s3-readme.html",
+      "at": 1798642079.3922255
+    }
+  ],
+  "R07-B": [
+    {
+      "attempt": 1,
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/lifecycle-transition-general-considerations.html",
+      "at": 1798642064.9217334
+    },
+    {
+      "attempt": 2,
+      "url": "https://docs.aws.amazon.com/en_en/AmazonS3/latest/userguide/lifecycle-transition-general-considerations.html",
+      "at": 1798642072.2339833
+    },
+    {
+      "attempt": 3,
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/API/API_PutBucketLifecycleConfiguration.html",
+      "at": 1798642073.7568436
+    },
+    {
+      "attempt": 4,
+      "url": "https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib.aws_s3-readme.html",
+      "at": 1798642080.9058251
+    },
+    {
+      "attempt": 5,
+      "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-properties-s3-bucket-lifecycleconfiguration.html",
+      "at": 1798642083.3933501
+    },
+    {
+      "attempt": 6,
+      "url": "https://docs.aws.amazon.com/he_il/AmazonS3/latest/userguide/lifecycle-transition-general-considerations.html",
+      "at": 1798642084.970313
+    }
+  ],
+  "R08-A": [
+    {
+      "attempt": 1,
+      "url": "https://blog.github.com/changelog/2024-04-16-deprecation-notice-v3-of-the-artifact-actions/",
+      "at": 1798642107.2630787
+    },
+    {
+      "attempt": 2,
+      "url": "https://raw.githubusercontent.com/actions/upload-artifact/main/README.md",
+      "at": 1798642109.7857227
+    }
+  ],
+  "R08-B": [
+    {
+      "attempt": 1,
+      "url": "https://blog.github.com/changelog/2024-04-16-deprecation-notice-v3-of-the-artifact-actions/",
+      "at": 1798642077.1073418
+    },
+    {
+      "attempt": 2,
+      "url": "https://github.com/actions/upload-artifact/blob/main/README.md",
+      "at": 1798642079.8660197
+    },
+    {
+      "attempt": 3,
+      "url": "https://github.com/actions/upload-artifact/blob/main/docs/MIGRATION.md",
+      "at": 1798642092.4871159
+    }
+  ],
+  "R09-A": [
+    {
+      "attempt": 1,
+      "url": "https://www.sqlite.org/releaselog/3_35_0.html",
+      "at": 1798642107.4728703
+    },
+    {
+      "attempt": 2,
+      "url": "https://sqlite.org/lang_returning.html",
+      "at": 1798642109.0835893
+    }
+  ],
+  "R09-B": [
+    {
+      "attempt": 1,
+      "url": "https://sqlite.org/releaselog/3_35_0.html",
+      "at": 1798642115.4647017
+    },
+    {
+      "attempt": 2,
+      "url": "https://sqlite.org/lang_returning.html",
+      "at": 1798642117.8458943
+    }
+  ],
+  "R10-A": [
+    {
+      "attempt": 1,
+      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.10.0",
+      "at": 1798642128.2307212
+    },
+    {
+      "attempt": 2,
+      "url": "https://developer.hashicorp.com/terraform/language/backend/s3",
+      "at": 1798642132.367363
+    },
+    {
+      "attempt": 3,
+      "url": "https://raw.githubusercontent.com/hashicorp/terraform/v1.9.8/internal/backend/remote-state/s3/backend.go",
+      "at": 1798642138.3775713
+    },
+    {
+      "attempt": 4,
+      "url": "https://developer.hashicorp.com/terraform/language/v1.9.x/backend/s3",
+      "at": 1798642140.3526113
+    },
+    {
+      "attempt": 5,
+      "url": "https://developer.hashicorp.com/terraform/language/v1.10.x/backend/s3",
+      "at": 1798642147.0097508
+    }
+  ],
+  "R10-B": [
+    {
+      "attempt": 1,
+      "url": "https://developer.hashicorp.com/terraform/language/backend/s3",
+      "at": 1798642124.2922175
+    },
+    {
+      "attempt": 2,
+      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.10.0",
+      "at": 1798642127.2070282
+    },
+    {
+      "attempt": 3,
+      "url": "https://raw.githubusercontent.com/hashicorp/terraform/v1.9.8/internal/backend/remote-state/s3/backend.go",
+      "at": 1798642131.951741
+    }
+  ]
+}
