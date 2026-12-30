@@ -1,0 +1,664 @@
+{
+  "R01-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://docs.python.org/3.13/library/argparse.html",
+      "url": "https://docs.python.org/3.13/library/argparse.html",
+      "retrievedAt": "2026-12-30T14:45:40Z",
+      "contentType": "text/html",
+      "rawSha256": "3148899bfde2d169b320b56a97301d8c6bc0b524658e9bf864672f8390bb9ce2",
+      "textSha256": "9c5360885b09a36caa6f3ee004a5e97024fbf5a51d296bc777d5adde34554e08",
+      "rawBytes": 309271,
+      "textBytes": 80183
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://docs.python.org/3.14/library/argparse.html",
+      "url": "https://docs.python.org/3.14/library/argparse.html",
+      "retrievedAt": "2026-12-30T14:45:44Z",
+      "contentType": "text/html",
+      "rawSha256": "20bbdfd86c05f80e6f03bacb7ece0deafaa41654fef1d450c32789740e2a99fc",
+      "textSha256": "786c197664ed4f5dc9c233e616aed1cc0bb8126a505becd35691fbe012aa4cbc",
+      "rawBytes": 337650,
+      "textBytes": 86879
+    }
+  ],
+  "R01-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://docs.python.org/3.13/library/argparse.html",
+      "url": "https://docs.python.org/3.13/library/argparse.html",
+      "retrievedAt": "2026-12-30T14:45:49Z",
+      "contentType": "text/html",
+      "rawSha256": "3148899bfde2d169b320b56a97301d8c6bc0b524658e9bf864672f8390bb9ce2",
+      "textSha256": "9c5360885b09a36caa6f3ee004a5e97024fbf5a51d296bc777d5adde34554e08",
+      "rawBytes": 309271,
+      "textBytes": 80183
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://docs.python.org/3.14/library/argparse.html",
+      "url": "https://docs.python.org/3.14/library/argparse.html",
+      "retrievedAt": "2026-12-30T14:45:51Z",
+      "contentType": "text/html",
+      "rawSha256": "20bbdfd86c05f80e6f03bacb7ece0deafaa41654fef1d450c32789740e2a99fc",
+      "textSha256": "786c197664ed4f5dc9c233e616aed1cc0bb8126a505becd35691fbe012aa4cbc",
+      "rawBytes": 337650,
+      "textBytes": 86879
+    }
+  ],
+  "R02-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://nodejs.org/download/release/v22.12.0/docs/api/sqlite.html",
+      "url": "https://nodejs.org/download/release/v22.12.0/docs/api/sqlite.html",
+      "retrievedAt": "2026-12-30T14:45:57Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "e24cbabe9e0e9f0c391fe083084649cc25eb4a4d63163920b32075d07ba4b278",
+      "textSha256": "a7ae2d1c63a904060ba347d6c30692ba445fa4796577135b8ce667d07286533c",
+      "rawBytes": 53791,
+      "textBytes": 17319
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://nodejs.org/download/release/v22.16.0/docs/api/sqlite.html",
+      "url": "https://nodejs.org/download/release/v22.16.0/docs/api/sqlite.html",
+      "retrievedAt": "2026-12-30T14:46:11Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "275b2e8c58e3058c91202955f80868ff0d2c4c0f7c6a3d2f47ec27e291612013",
+      "textSha256": "d9fb16916db3f2df6cc681ed4003ecaf136b4a90a3ca406755695c7e8019167d",
+      "rawBytes": 91745,
+      "textBytes": 31947
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://nodejs.org/download/release/v22.13.0/docs/api/sqlite.html",
+      "url": "https://nodejs.org/download/release/v22.13.0/docs/api/sqlite.html",
+      "retrievedAt": "2026-12-30T14:46:13Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "9e7ad0c783519d2d0f3887d9ecbc0b883874f3e804761559d953d0b04df47e4e",
+      "textSha256": "5a8a806cf7852e42bac177e9cc40b418b3a31780cc09d84880362417264e2452",
+      "rawBytes": 61926,
+      "textBytes": 20366
+    }
+  ],
+  "R02-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://nodejs.org/download/release/v22.12.0/docs/api/sqlite.html",
+      "url": "https://nodejs.org/download/release/v22.12.0/docs/api/sqlite.html",
+      "retrievedAt": "2026-12-30T14:45:57Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "e24cbabe9e0e9f0c391fe083084649cc25eb4a4d63163920b32075d07ba4b278",
+      "textSha256": "a7ae2d1c63a904060ba347d6c30692ba445fa4796577135b8ce667d07286533c",
+      "rawBytes": 53791,
+      "textBytes": 17319
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://nodejs.org/download/release/v22.16.0/docs/api/sqlite.html",
+      "url": "https://nodejs.org/download/release/v22.16.0/docs/api/sqlite.html",
+      "retrievedAt": "2026-12-30T14:46:00Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "275b2e8c58e3058c91202955f80868ff0d2c4c0f7c6a3d2f47ec27e291612013",
+      "textSha256": "d9fb16916db3f2df6cc681ed4003ecaf136b4a90a3ca406755695c7e8019167d",
+      "rawBytes": 91745,
+      "textBytes": 31947
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://nodejs.org/download/release/v22.13.0/docs/api/sqlite.html",
+      "url": "https://nodejs.org/download/release/v22.13.0/docs/api/sqlite.html",
+      "retrievedAt": "2026-12-30T14:46:08Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "9e7ad0c783519d2d0f3887d9ecbc0b883874f3e804761559d953d0b04df47e4e",
+      "textSha256": "5a8a806cf7852e42bac177e9cc40b418b3a31780cc09d84880362417264e2452",
+      "rawBytes": 61926,
+      "textBytes": 20366
+    }
+  ],
+  "R03-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://www.postgresql.org/docs/16/sql-merge.html",
+      "url": "https://www.postgresql.org/docs/16/sql-merge.html",
+      "retrievedAt": "2026-12-30T14:46:07Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "a294ba8195cc64dc34ffc383d836cb56e1af0c1cc79c72d54054fc5b1dc60ae2",
+      "textSha256": "3abf998a77aede2d6e4a9618bd64825bc38a3b142fe2a6d8cd28ed1460f57f5f",
+      "rawBytes": 35098,
+      "textBytes": 14899
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://www.postgresql.org/docs/17/sql-merge.html",
+      "url": "https://www.postgresql.org/docs/17/sql-merge.html",
+      "retrievedAt": "2026-12-30T14:46:10Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "30516018c8e9d42bb198c24ba4c048c6e0dda7f432f61d4fbb8054c75199ca78",
+      "textSha256": "80116940e100670d4596c756d89a5dbc03f9d2423124fb24f7f84fc6fb9ca8d7",
+      "rawBytes": 41655,
+      "textBytes": 19007
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://www.postgresql.org/docs/17/release-17.html",
+      "url": "https://www.postgresql.org/docs/17/release-17.html",
+      "retrievedAt": "2026-12-30T14:46:12Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "fef5fc0cc2ed8c886144c1bd2942e8734b5928ec1833581e034c777003e199e9",
+      "textSha256": "7d13ec0ded6934d9e365ef54869aaf49daf0865fa65251ce475f4e1c330546a0",
+      "rawBytes": 133431,
+      "textBytes": 35868
+    },
+    {
+      "capture": "s04.txt",
+      "raw": "s04.body",
+      "requestedUrl": "https://www.postgresql.org/docs/17/functions-merge-support.html",
+      "url": "https://www.postgresql.org/docs/17/functions-merge-support.html",
+      "retrievedAt": "2026-12-30T14:46:20Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "834d712d56b7f81c60ee4687024eb782d683faef19f79dc3eb37f1b4cf033916",
+      "textSha256": "db840c22de37bddcff5de79ce7d1d224c8d99e353a41da381de27c36980a8352",
+      "rawBytes": 12538,
+      "textBytes": 1842
+    }
+  ],
+  "R03-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://www.postgresql.org/docs/16/sql-merge.html",
+      "url": "https://www.postgresql.org/docs/16/sql-merge.html",
+      "retrievedAt": "2026-12-30T14:46:24Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "a294ba8195cc64dc34ffc383d836cb56e1af0c1cc79c72d54054fc5b1dc60ae2",
+      "textSha256": "3abf998a77aede2d6e4a9618bd64825bc38a3b142fe2a6d8cd28ed1460f57f5f",
+      "rawBytes": 35098,
+      "textBytes": 14899
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://www.postgresql.org/docs/17/release-17.html",
+      "url": "https://www.postgresql.org/docs/17/release-17.html",
+      "retrievedAt": "2026-12-30T14:46:26Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "fef5fc0cc2ed8c886144c1bd2942e8734b5928ec1833581e034c777003e199e9",
+      "textSha256": "7d13ec0ded6934d9e365ef54869aaf49daf0865fa65251ce475f4e1c330546a0",
+      "rawBytes": 133431,
+      "textBytes": 35868
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://www.postgresql.org/docs/17/functions-merge-support.html",
+      "url": "https://www.postgresql.org/docs/17/functions-merge-support.html",
+      "retrievedAt": "2026-12-30T14:46:28Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "834d712d56b7f81c60ee4687024eb782d683faef19f79dc3eb37f1b4cf033916",
+      "textSha256": "db840c22de37bddcff5de79ce7d1d224c8d99e353a41da381de27c36980a8352",
+      "rawBytes": 12538,
+      "textBytes": 1842
+    }
+  ],
+  "R04-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://docs.djangoproject.com/en/5.1/ref/middleware/",
+      "url": "https://docs.djangoproject.com/en/5.1/ref/middleware/",
+      "retrievedAt": "2026-12-30T14:46:43Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "3612033c48688acbf6f2bc79812a37918dcfd8cdc43ddc7bb9adacce16f35c76",
+      "textSha256": "e88734800c529bc17d662eb38c337018107b6b646c2edbb89c976654e3a3e65c",
+      "rawBytes": 100839,
+      "textBytes": 24815
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://docs.djangoproject.com/en/5.0/ref/middleware/",
+      "url": "https://docs.djangoproject.com/en/5.0/ref/middleware/",
+      "retrievedAt": "2026-12-30T14:46:46Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "b604d6a1dd9063a35e3a300a7275cfff28503c61abdeb1163f67de65082c9215",
+      "textSha256": "4d6ea259e5961a791f7e075964df2d0861e1030276438e2182d8c2f774b48f00",
+      "rawBytes": 90331,
+      "textBytes": 22638
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://docs.djangoproject.com/en/5.1/releases/5.1/",
+      "url": "https://docs.djangoproject.com/en/5.1/releases/5.1/",
+      "retrievedAt": "2026-12-30T14:46:50Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "fc7803a5814fbd4cffde4d40e1e7451ad52decd578c9323ce2b85ad680730f83",
+      "textSha256": "aa9760b8c4877f6b78ae4f0e3d2cfcfc4b9cd212d7ce8fde028b3382a01df618",
+      "rawBytes": 88877,
+      "textBytes": 18142
+    }
+  ],
+  "R04-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://docs.djangoproject.com/en/5.1/ref/middleware/",
+      "url": "https://docs.djangoproject.com/en/5.1/ref/middleware/",
+      "retrievedAt": "2026-12-30T14:46:33Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "3612033c48688acbf6f2bc79812a37918dcfd8cdc43ddc7bb9adacce16f35c76",
+      "textSha256": "e88734800c529bc17d662eb38c337018107b6b646c2edbb89c976654e3a3e65c",
+      "rawBytes": 100839,
+      "textBytes": 24815
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://docs.djangoproject.com/en/5.1/releases/5.1/",
+      "url": "https://docs.djangoproject.com/en/5.1/releases/5.1/",
+      "retrievedAt": "2026-12-30T14:46:35Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "fc7803a5814fbd4cffde4d40e1e7451ad52decd578c9323ce2b85ad680730f83",
+      "textSha256": "aa9760b8c4877f6b78ae4f0e3d2cfcfc4b9cd212d7ce8fde028b3382a01df618",
+      "rawBytes": 88877,
+      "textBytes": 18142
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://docs.djangoproject.com/en/5.0/ref/middleware/",
+      "url": "https://docs.djangoproject.com/en/5.0/ref/middleware/",
+      "retrievedAt": "2026-12-30T14:46:38Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "b604d6a1dd9063a35e3a300a7275cfff28503c61abdeb1163f67de65082c9215",
+      "textSha256": "4d6ea259e5961a791f7e075964df2d0861e1030276438e2182d8c2f774b48f00",
+      "rawBytes": 90331,
+      "textBytes": 22638
+    },
+    {
+      "capture": "s04.txt",
+      "raw": "s04.body",
+      "requestedUrl": "https://docs.djangoproject.com/en/5.1/topics/auth/default/",
+      "url": "https://docs.djangoproject.com/en/5.1/topics/auth/default/",
+      "retrievedAt": "2026-12-30T14:46:47Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "65f3318ce436728f1f635e668ffa35608ad15422ab24a7371de7122b28b27d1e",
+      "textSha256": "0cec6d0d63f64930aceb87fd4c205ebbc401ddc9f2893c587d49b4bee0b31a76",
+      "rawBytes": 251932,
+      "textBytes": 60556
+    }
+  ],
+  "R05-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://pkg.go.dev/math/rand@go1.23.0",
+      "url": "https://pkg.go.dev/math/rand@go1.23.0",
+      "retrievedAt": "2026-12-30T14:46:52Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "252c198b98b3ff50788a93f2d00dbd446cb8f5aaac629787e27ec4f63cd1ecb0",
+      "textSha256": "7230276aa2b09988f7da757d522e35468ee3cc7905453b629d87b3044cc29a86",
+      "rawBytes": 113018,
+      "textBytes": 18920
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://go.dev/doc/godebug",
+      "url": "https://go.dev/doc/godebug",
+      "retrievedAt": "2026-12-30T14:46:58Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "6aaf27e40eb5cca27f6e53f71d8dadcfa22436972899fff276a4f62f4862dfd4",
+      "textSha256": "0635e2ecdffb307be6d63dd3dc09266d22da811b0b4d1992e6e1d46934b052b5",
+      "rawBytes": 62037,
+      "textBytes": 28580
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://go.dev/doc/go1.24",
+      "url": "https://go.dev/doc/go1.24",
+      "retrievedAt": "2026-12-30T14:47:02Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "d35c2d52a864b3474451e28fb89bae013edba4adcc1fa7164796267c0e4ec4e7",
+      "textSha256": "ded9e7caae71e4dd1dd6d5da8f507f4be7fbb4369e8c5c76e9bb424c459e4347",
+      "rawBytes": 82634,
+      "textBytes": 29862
+    }
+  ],
+  "R05-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://pkg.go.dev/math/rand@go1.23.0",
+      "url": "https://pkg.go.dev/math/rand@go1.23.0",
+      "retrievedAt": "2026-12-30T14:46:56Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "252c198b98b3ff50788a93f2d00dbd446cb8f5aaac629787e27ec4f63cd1ecb0",
+      "textSha256": "7230276aa2b09988f7da757d522e35468ee3cc7905453b629d87b3044cc29a86",
+      "rawBytes": 113018,
+      "textBytes": 18920
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://go.dev/doc/godebug",
+      "url": "https://go.dev/doc/godebug",
+      "retrievedAt": "2026-12-30T14:46:57Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "6aaf27e40eb5cca27f6e53f71d8dadcfa22436972899fff276a4f62f4862dfd4",
+      "textSha256": "0635e2ecdffb307be6d63dd3dc09266d22da811b0b4d1992e6e1d46934b052b5",
+      "rawBytes": 62037,
+      "textBytes": 28580
+    }
+  ],
+  "R06-A": [
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://developer.android.com/about/versions/16/behavior-changes-16",
+      "url": "https://developer.android.com/about/versions/16/behavior-changes-16",
+      "retrievedAt": "2026-12-30T14:47:40Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "9f0cb8d6b7f10992b48d486e853c7099b1910f7016bda9eadb42a4a2c28367d8",
+      "textSha256": "24c8d3e0b9b6d2a17c159ca338eb1c0cbb4c6d83b6000bbd6e211dba7326d082",
+      "rawBytes": 319066,
+      "textBytes": 36461
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://developer.android.com/develop/ui/views/layout/edge-to-edge",
+      "url": "https://developer.android.com/develop/ui/views/layout/edge-to-edge",
+      "retrievedAt": "2026-12-30T14:47:43Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "e29c68e6c4d621a4b20a2ea41b6099b6ebce5bae021f15dc4b39ba437d468a6f",
+      "textSha256": "8a3238a9a08977e1d831e767d63a503ab6fee4bcfa119f50c748f9d2277b90e0",
+      "rawBytes": 396954,
+      "textBytes": 33967
+    },
+    {
+      "capture": "s04.txt",
+      "raw": "s04.body",
+      "requestedUrl": "https://developer.android.com/about/versions/15/behavior-changes-15",
+      "url": "https://developer.android.com/about/versions/15/behavior-changes-15",
+      "retrievedAt": "2026-12-30T14:47:45Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "de77010f58a8eb860b4a39373b369030b4bec6d6aa48963e57ece099947b5a9d",
+      "textSha256": "4fa9a7ac7da5953992c1e281e8eda4970999ecb01498fe318c15dd03e53d07fa",
+      "rawBytes": 336611,
+      "textBytes": 43402
+    }
+  ],
+  "R06-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://developer.android.com/about/versions/16/behavior-changes-16",
+      "url": "https://developer.android.com/about/versions/16/behavior-changes-16",
+      "retrievedAt": "2026-12-30T14:47:29Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "580d972c97063f7a82fde45de6f741bf02d1a9fb389f35f6d173fa89b9fb3862",
+      "textSha256": "24c8d3e0b9b6d2a17c159ca338eb1c0cbb4c6d83b6000bbd6e211dba7326d082",
+      "rawBytes": 319070,
+      "textBytes": 36461
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://developer.android.com/about/versions/15/behavior-changes-15",
+      "url": "https://developer.android.com/about/versions/15/behavior-changes-15",
+      "retrievedAt": "2026-12-30T14:47:36Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "ec6a865808900cf8fc9df6dd2a0770c12cab091585c3b2bb3e341708d1d86bcb",
+      "textSha256": "4fa9a7ac7da5953992c1e281e8eda4970999ecb01498fe318c15dd03e53d07fa",
+      "rawBytes": 336607,
+      "textBytes": 43402
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://developer.android.com/develop/ui/views/layout/edge-to-edge",
+      "url": "https://developer.android.com/develop/ui/views/layout/edge-to-edge",
+      "retrievedAt": "2026-12-30T14:47:39Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "62d67abe1b802becfd9aa19834742c4dc9128f107cfe7282c83752d21ae43e21",
+      "textSha256": "8a3238a9a08977e1d831e767d63a503ab6fee4bcfa119f50c748f9d2277b90e0",
+      "rawBytes": 396958,
+      "textBytes": 33967
+    }
+  ],
+  "R07-A": [],
+  "R07-B": [],
+  "R08-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://blog.github.com/changelog/2024-04-16-deprecation-notice-v3-of-the-artifact-actions/",
+      "url": "https://blog.github.com/changelog/2024-04-16-deprecation-notice-v3-of-the-artifact-actions/",
+      "retrievedAt": "2026-12-30T14:48:29Z",
+      "contentType": "text/html",
+      "rawSha256": "543b54f1ccf2fd1c1aa110a2faeedf6b2ed0719899a3f8c22e10f9b7d2cfc39f",
+      "textSha256": "4d83fa1eeab54985fb998798433cb3ebe0acac2df9816c8172d36e553c246f27",
+      "rawBytes": 57462,
+      "textBytes": 3300
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://raw.githubusercontent.com/actions/upload-artifact/main/README.md",
+      "url": "https://raw.githubusercontent.com/actions/upload-artifact/main/README.md",
+      "retrievedAt": "2026-12-30T14:48:31Z",
+      "contentType": "text/plain; charset=utf-8",
+      "rawSha256": "82e3d7226dabea938b107b93e015aa816150d6894fff631064aa2884c26771f7",
+      "textSha256": "82e3d7226dabea938b107b93e015aa816150d6894fff631064aa2884c26771f7",
+      "rawBytes": 18601,
+      "textBytes": 18601
+    }
+  ],
+  "R08-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://blog.github.com/changelog/2024-04-16-deprecation-notice-v3-of-the-artifact-actions/",
+      "url": "https://blog.github.com/changelog/2024-04-16-deprecation-notice-v3-of-the-artifact-actions/",
+      "retrievedAt": "2026-12-30T14:47:59Z",
+      "contentType": "text/html",
+      "rawSha256": "543b54f1ccf2fd1c1aa110a2faeedf6b2ed0719899a3f8c22e10f9b7d2cfc39f",
+      "textSha256": "4d83fa1eeab54985fb998798433cb3ebe0acac2df9816c8172d36e553c246f27",
+      "rawBytes": 57462,
+      "textBytes": 3300
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://github.com/actions/upload-artifact/blob/main/README.md",
+      "url": "https://github.com/actions/upload-artifact/blob/main/README.md",
+      "retrievedAt": "2026-12-30T14:48:05Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "26893f8b314b07e9c96b716cee1edeb6e8bfb8399cf152ed73afbc5adafd4299",
+      "textSha256": "8f8932e687b32159e9a8cc1ed818609300dfc9a0eccb15319e1cf426953a44bf",
+      "rawBytes": 371209,
+      "textBytes": 17824
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://github.com/actions/upload-artifact/blob/main/docs/MIGRATION.md",
+      "url": "https://github.com/actions/upload-artifact/blob/main/docs/MIGRATION.md",
+      "retrievedAt": "2026-12-30T14:48:14Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "bfe0e23fe395685e16e11c1bae662cf4892e6fbc265fd93866e3d53a2f0774c3",
+      "textSha256": "d17c8f8fed062695a9c867147d9df2e80b0723b33d2afc592038ce24646b8e2d",
+      "rawBytes": 243303,
+      "textBytes": 8938
+    }
+  ],
+  "R09-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://www.sqlite.org/releaselog/3_35_0.html",
+      "url": "https://www.sqlite.org/releaselog/3_35_0.html",
+      "retrievedAt": "2026-12-30T14:48:28Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "44c8304719b5c9c487c85515870109f256a39352158a9b9796f4bcfc0d9b5516",
+      "textSha256": "5f8f8573bb569e7ed0839942bda8abcfcecc4ec15c53e60ea736c0f01cbf9c49",
+      "rawBytes": 8635,
+      "textBytes": 3674
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://sqlite.org/lang_returning.html",
+      "url": "https://sqlite.org/lang_returning.html",
+      "retrievedAt": "2026-12-30T14:48:31Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "478b68d32fcf1e5cfd3d70148c9654742164f5041779a7eceb27656584849570",
+      "textSha256": "9829a8dc6fdd3de80cd67ecba04eec4b422b1cce0d7d31e7ba0a0a01c0fbe275",
+      "rawBytes": 315876,
+      "textBytes": 11250
+    }
+  ],
+  "R09-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://sqlite.org/releaselog/3_35_0.html",
+      "url": "https://sqlite.org/releaselog/3_35_0.html",
+      "retrievedAt": "2026-12-30T14:48:37Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "44c8304719b5c9c487c85515870109f256a39352158a9b9796f4bcfc0d9b5516",
+      "textSha256": "5f8f8573bb569e7ed0839942bda8abcfcecc4ec15c53e60ea736c0f01cbf9c49",
+      "rawBytes": 8635,
+      "textBytes": 3674
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://sqlite.org/lang_returning.html",
+      "url": "https://sqlite.org/lang_returning.html",
+      "retrievedAt": "2026-12-30T14:48:39Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "478b68d32fcf1e5cfd3d70148c9654742164f5041779a7eceb27656584849570",
+      "textSha256": "9829a8dc6fdd3de80cd67ecba04eec4b422b1cce0d7d31e7ba0a0a01c0fbe275",
+      "rawBytes": 315876,
+      "textBytes": 11250
+    }
+  ],
+  "R10-A": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://github.com/hashicorp/terraform/releases/tag/v1.10.0",
+      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.10.0",
+      "retrievedAt": "2026-12-30T14:48:51Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "fcfb642625e8ba65171e779fcb614af732d9646e10ffb4251c69416036715ffa",
+      "textSha256": "a0a84ef7870660d1799332bad2dd27e07d9bd9d6f59873979a6662c3ea483d92",
+      "rawBytes": 163662,
+      "textBytes": 7397
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://developer.hashicorp.com/terraform/language/backend/s3",
+      "url": "https://developer.hashicorp.com/terraform/language/backend/s3",
+      "retrievedAt": "2026-12-30T14:48:54Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "01dcf4a3e2214bb7ff12567fe0c7eeec34f8b5ddf62c9b3176f5f0515211eda0",
+      "textSha256": "194b68c5959d75ad2dcdd8e235bf969a535c8421bbfd53207d596d0c5fd1fe3c",
+      "rawBytes": 479813,
+      "textBytes": 31444
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://raw.githubusercontent.com/hashicorp/terraform/v1.9.8/internal/backend/remote-state/s3/backend.go",
+      "url": "https://raw.githubusercontent.com/hashicorp/terraform/v1.9.8/internal/backend/remote-state/s3/backend.go",
+      "retrievedAt": "2026-12-30T14:49:00Z",
+      "contentType": "text/plain; charset=utf-8",
+      "rawSha256": "f15c33d4245824c095c3bd7c5160cee3bfdf27b139c6c3d831b6cac6606b36e0",
+      "textSha256": "f15c33d4245824c095c3bd7c5160cee3bfdf27b139c6c3d831b6cac6606b36e0",
+      "rawBytes": 48023,
+      "textBytes": 48023
+    },
+    {
+      "capture": "s04.txt",
+      "raw": "s04.body",
+      "requestedUrl": "https://developer.hashicorp.com/terraform/language/v1.9.x/backend/s3",
+      "url": "https://developer.hashicorp.com/terraform/language/v1.9.x/backend/s3",
+      "retrievedAt": "2026-12-30T14:49:02Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "5eb9982f90a0b0cf0c79d2918d96b762de3d888b34a42c331753fc35eb53937b",
+      "textSha256": "e30f9f7b9497bff73ea0f3c140ea1c8d73093a8fd60d6910da0d38801e31bb4b",
+      "rawBytes": 480314,
+      "textBytes": 32561
+    },
+    {
+      "capture": "s05.txt",
+      "raw": "s05.body",
+      "requestedUrl": "https://developer.hashicorp.com/terraform/language/v1.10.x/backend/s3",
+      "url": "https://developer.hashicorp.com/terraform/language/v1.10.x/backend/s3",
+      "retrievedAt": "2026-12-30T14:49:09Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "d80ce7f467f536c93ff85d7919de9e3d549921f1f0e63e252126dc97e954ab14",
+      "textSha256": "3200484968d19949f64cd3785b979d1dd77be2c79038fe95f5fc50204c448b02",
+      "rawBytes": 475464,
+      "textBytes": 32311
+    }
+  ],
+  "R10-B": [
+    {
+      "capture": "s01.txt",
+      "raw": "s01.body",
+      "requestedUrl": "https://developer.hashicorp.com/terraform/language/backend/s3",
+      "url": "https://developer.hashicorp.com/terraform/language/backend/s3",
+      "retrievedAt": "2026-12-30T14:48:46Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "01dcf4a3e2214bb7ff12567fe0c7eeec34f8b5ddf62c9b3176f5f0515211eda0",
+      "textSha256": "194b68c5959d75ad2dcdd8e235bf969a535c8421bbfd53207d596d0c5fd1fe3c",
+      "rawBytes": 479813,
+      "textBytes": 31444
+    },
+    {
+      "capture": "s02.txt",
+      "raw": "s02.body",
+      "requestedUrl": "https://github.com/hashicorp/terraform/releases/tag/v1.10.0",
+      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.10.0",
+      "retrievedAt": "2026-12-30T14:48:50Z",
+      "contentType": "text/html; charset=utf-8",
+      "rawSha256": "6896b3019bd54988fb665f1f40420a9b34328d43ef106e367dea543e67a36bdd",
+      "textSha256": "a0a84ef7870660d1799332bad2dd27e07d9bd9d6f59873979a6662c3ea483d92",
+      "rawBytes": 163662,
+      "textBytes": 7397
+    },
+    {
+      "capture": "s03.txt",
+      "raw": "s03.body",
+      "requestedUrl": "https://raw.githubusercontent.com/hashicorp/terraform/v1.9.8/internal/backend/remote-state/s3/backend.go",
+      "url": "https://raw.githubusercontent.com/hashicorp/terraform/v1.9.8/internal/backend/remote-state/s3/backend.go",
+      "retrievedAt": "2026-12-30T14:48:55Z",
+      "contentType": "text/plain; charset=utf-8",
+      "rawSha256": "f15c33d4245824c095c3bd7c5160cee3bfdf27b139c6c3d831b6cac6606b36e0",
+      "textSha256": "f15c33d4245824c095c3bd7c5160cee3bfdf27b139c6c3d831b6cac6606b36e0",
+      "rawBytes": 48023,
+      "textBytes": 48023
+    }
+  ]
+}
