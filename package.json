@@ -1,0 +1,11 @@
+{
+  "name": "capture-receipt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline capture identity receipts for research evidence",
+  "type": "module",
+  "bin": { "capture-receipt": "bin/capture-receipt.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "files": ["bin", "README.md"]
+}
